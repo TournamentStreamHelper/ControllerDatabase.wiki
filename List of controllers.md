@@ -2419,6 +2419,342 @@ False
 
 <details>
 
+### Wii U Pro Controller
+
+![Wii U Pro Controller](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiiupro//image.png)
+
+*More information: https://archive.org/details/wii-u-operations-manual*
+
+#### Functions
+
+<details>
+
+
+##### `2_4ghz`
+False
+
+##### `accelerometer`
+False
+
+##### `action_buttons`
+
+<details>
+
+
+###### `0`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+A
+
+
+</details>
+
+###### `1`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+B
+
+
+</details>
+
+###### `2`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+X
+
+
+</details>
+
+###### `3`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+Y
+
+
+</details>
+
+###### `4`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+L
+
+
+</details>
+
+###### `5`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+R
+
+
+</details>
+
+###### `6`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+ZL
+
+
+</details>
+
+###### `7`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+ZR
+
+
+</details>
+
+
+</details>
+
+
+##### `analog_sticks`
+
+<details>
+
+
+###### `0`
+
+<details>
+
+
+####### `has_button`
+True
+
+####### `name`
+Left Stick
+
+
+</details>
+
+###### `1`
+
+<details>
+
+
+####### `has_button`
+True
+
+####### `name`
+Right Stick
+
+
+</details>
+
+
+</details>
+
+
+##### `bluetooth`
+True
+
+##### `cable`
+None
+
+##### `digital_sticks`
+None
+
+##### `digital_to_analog_conversion`
+None
+
+##### `directional_buttons`
+
+<details>
+
+
+###### `0`
+
+<details>
+
+
+####### `set`
+
+<details>
+
+
+######## `0`
+Up
+
+######## `1`
+Down
+
+######## `2`
+Left
+
+######## `3`
+Right
+
+
+</details>
+
+
+####### `socd_prevention`
+
+<details>
+
+
+######## `hardware`
+True
+
+######## `software`
+None
+
+
+</details>
+
+
+
+</details>
+
+
+</details>
+
+
+##### `extension_ports`
+None
+
+##### `gyroscope`
+False
+
+##### `headset_port`
+False
+
+##### `ir_reciever`
+False
+
+##### `macro`
+False
+
+##### `menu_buttons`
+
+<details>
+
+
+###### `0`
+-
+
+###### `1`
++
+
+
+</details>
+
+
+##### `microphone`
+False
+
+##### `native_consoles`
+
+<details>
+
+
+###### `0`
+wiiu
+
+
+</details>
+
+
+##### `other_buttons`
+
+<details>
+
+
+###### `0`
+Sync
+
+###### `1`
+Power
+
+
+</details>
+
+
+##### `pc_steaminput`
+False
+
+##### `pc_xinput`
+False
+
+##### `rumble`
+enhanced
+
+##### `speaker`
+False
+
+##### `system_buttons`
+
+<details>
+
+
+###### `0`
+Home
+
+
+</details>
+
+
+##### `touch_screens`
+None
+
+##### `trackpads`
+None
+
+##### `turbo`
+False
+
+
+</details>
+
 ### Nintendo Switch Pro Controller
 
 ![Nintendo Switch Pro Controller](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/procon//image.png)
@@ -2768,6 +3104,8 @@ False
 ### Nintendo Wii Remote
 
 ![Nintendo Wii Remote](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiimote//image.png)
+
+*More information: https://archive.org/details/wii-u-operations-manual*
 
 #### Functions
 
@@ -3345,6 +3683,380 @@ None
 
 ##### `touch_screens`
 None
+
+##### `trackpads`
+None
+
+##### `turbo`
+False
+
+
+</details>
+
+### Wii U Gamepad
+
+![Wii U Gamepad](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiiugamepad//image.png)
+
+*More information: https://archive.org/details/wii-u-operations-manual*
+
+#### Functions
+
+<details>
+
+
+##### `2_4ghz`
+False
+
+##### `accelerometer`
+True
+
+##### `action_buttons`
+
+<details>
+
+
+###### `0`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+A
+
+
+</details>
+
+###### `1`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+B
+
+
+</details>
+
+###### `2`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+X
+
+
+</details>
+
+###### `3`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+Y
+
+
+</details>
+
+###### `4`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+L
+
+
+</details>
+
+###### `5`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+R
+
+
+</details>
+
+###### `6`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+ZL
+
+
+</details>
+
+###### `7`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+ZR
+
+
+</details>
+
+
+</details>
+
+
+##### `analog_sticks`
+
+<details>
+
+
+###### `0`
+
+<details>
+
+
+####### `has_button`
+True
+
+####### `name`
+Left Stick
+
+
+</details>
+
+###### `1`
+
+<details>
+
+
+####### `has_button`
+True
+
+####### `name`
+Right Stick
+
+
+</details>
+
+
+</details>
+
+
+##### `bluetooth`
+False
+
+##### `cable`
+None
+
+##### `digital_sticks`
+None
+
+##### `digital_to_analog_conversion`
+None
+
+##### `directional_buttons`
+
+<details>
+
+
+###### `0`
+
+<details>
+
+
+####### `set`
+
+<details>
+
+
+######## `0`
+Up
+
+######## `1`
+Down
+
+######## `2`
+Left
+
+######## `3`
+Right
+
+
+</details>
+
+
+####### `socd_prevention`
+
+<details>
+
+
+######## `hardware`
+True
+
+######## `software`
+None
+
+
+</details>
+
+
+
+</details>
+
+
+</details>
+
+
+##### `extension_ports`
+1
+
+##### `gyroscope`
+True
+
+##### `headset_port`
+True
+
+##### `ir_reciever`
+False
+
+##### `macro`
+False
+
+##### `menu_buttons`
+
+<details>
+
+
+###### `0`
+-
+
+###### `1`
++
+
+
+</details>
+
+
+##### `microphone`
+True
+
+##### `native_consoles`
+
+<details>
+
+
+###### `0`
+wiiu
+
+
+</details>
+
+
+##### `other_buttons`
+
+<details>
+
+
+###### `0`
+Sync
+
+###### `1`
+Power
+
+###### `2`
+TV
+
+###### `3`
+Volume Slider
+
+
+</details>
+
+
+##### `pc_steaminput`
+False
+
+##### `pc_xinput`
+False
+
+##### `rumble`
+enhanced
+
+##### `speaker`
+True
+
+##### `system_buttons`
+
+<details>
+
+
+###### `0`
+Home
+
+
+</details>
+
+
+##### `touch_screens`
+
+<details>
+
+
+###### `0`
+
+<details>
+
+
+####### `resolution`
+
+<details>
+
+
+######## `0`
+854
+
+######## `1`
+480
+
+
+</details>
+
+
+####### `type`
+resistive
+
+
+</details>
+
+
+</details>
+
 
 ##### `trackpads`
 None
