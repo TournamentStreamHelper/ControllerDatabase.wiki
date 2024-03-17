@@ -1396,6 +1396,8 @@ Note: Must include a name for the base variant
 </summary>
 <blockquote>
 
+**Title:** Image
+
 |              |          |
 | ------------ | -------- |
 | **Type**     | `string` |
@@ -1411,10 +1413,20 @@ Note: Must include a name for the base variant
 </summary>
 <blockquote>
 
+**Title:** Image
+
 |              |          |
 | ------------ | -------- |
 | **Type**     | `string` |
 | **Required** | Yes      |
+
+**Description:** Name of a PNG image showing the mentionned variant
+The image must be placed in the same folder as this config file
+Note: At least one of the variants must use the default `image.png` file
+
+| Restrictions                      |                                                                                                                    |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| **Must match regular expression** | ```(.*)\.(p\|P)(n\|N)(g\|G)``` [Test](https://regex101.com/?regex=%28.%2A%29%5C.%28p%7CP%29%28n%7CN%29%28g%7CG%29) |
 
 </blockquote>
 </details>
@@ -1423,4 +1435,4 @@ Note: Must include a name for the base variant
 </details>
 
 ----------------------------------------------------------------------------------------------------------------------------
-Generated using [json-schema-for-humans](https://github.com/coveooss/json-schema-for-humans) on 2024-03-17 at 00:03:36 +0000
+Generated using [json-schema-for-humans](https://github.com/coveooss/json-schema-for-humans) on 2024-03-17 at 00:32:11 +0000
