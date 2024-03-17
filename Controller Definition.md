@@ -1396,7 +1396,7 @@ Note: Must include a name for the base variant
 </summary>
 <blockquote>
 
-**Title:** Image
+**Title:** Name
 
 |              |          |
 | ------------ | -------- |
@@ -1435,4 +1435,4 @@ Note: At least one of the variants must use the default `image.png` file
 </details>
 
 ----------------------------------------------------------------------------------------------------------------------------
-Generated using [json-schema-for-humans](https://github.com/coveooss/json-schema-for-humans) on 2024-03-17 at 00:32:11 +0000
+Generated using [json-schema-for-humans](https://github.com/coveooss/json-schema-for-humans) on 2024-03-17 at 00:33:46 +0000
