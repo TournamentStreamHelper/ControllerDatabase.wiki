@@ -2,11 +2,7 @@
 
 *Any video game console, computer or phone being used as a portable system with its own set of controls, or as a controller for another console*
 
-<details>
-
 ## Nintendo
-
-<details>
 
 ### Nintendo 2DS
 
@@ -2090,19 +2086,11 @@ False
 
 </details>
 
-</details>
-
-</details>
-
 # Pads
 
 *Traditional controllers, as seen shipped with consoles like the Sony PlayStation 5, Microsoft Xbox Series X|S or the Nintendo Switch, or 3rd-party alternatives resembling said controllers*
 
-<details>
-
 ## 8BitDo
-
-<details>
 
 ### 8BitDo Lite
 
@@ -2579,11 +2567,7 @@ True
 
 </details>
 
-</details>
-
 ## Hori
-
-<details>
 
 ### Pokken Tournament Pro Pad
 
@@ -2878,11 +2862,7 @@ False
 
 </details>
 
-</details>
-
 ## Microsoft
-
-<details>
 
 ### Microsoft Xbox Wireless Controller (Xbox Series X|S variant)
 
@@ -3235,11 +3215,7 @@ False
 
 </details>
 
-</details>
-
 ## Nintendo
-
-<details>
 
 ### Nintendo GameCube Controller
 
@@ -5354,11 +5330,7 @@ False
 
 </details>
 
-</details>
-
 ## Valve
-
-<details>
 
 ### Steam Controller
 
@@ -5691,19 +5663,11 @@ False
 
 </details>
 
-</details>
-
-</details>
-
 # Leverless Controllers
 
 *Controllers whose goal is to mimic the layout of a keyboard while being used on a console or in a local multiplayer environment. Traditionally refers to a controller with an arcade stick layout but which removes the digital stick in favor of directional buttons (e.g. Hitbox, Snack Box Micro) but can also refer to other some other all-button alternatives such as the B0XX.*
 
-<details>
-
 ## Keybox
-
-<details>
 
 ### Keybox Fusion
 
@@ -6175,10 +6139,6 @@ False
 <picture>
 <img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/fusion//mirror.png" alt="Mirrored" height="150"/>
 </picture>
-
-</details>
-
-</details>
 
 </details>
 
