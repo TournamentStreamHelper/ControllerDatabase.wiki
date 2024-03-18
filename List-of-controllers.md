@@ -10,7 +10,9 @@
 
 ### Nintendo 2DS
 
-![Nintendo 2DS](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/2ds//image.png)
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/2ds//image.png" alt="Nintendo 2DS" height="300">
+</picture>
 
 #### Functions
 
@@ -325,7 +327,9 @@ False
 
 ### New Nintendo 2DS XL
 
-![New Nintendo 2DS XL](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/2ds_ll//image.png)
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/2ds_ll//image.png" alt="New Nintendo 2DS XL" height="300">
+</picture>
 
 *More information: https://fs-prod-cdn.nintendo-europe.com/media/downloads/support_1/new_nintendo_3ds/NewNintendo2DSXL_OperationsManual_UKV.pdf*
 
@@ -684,7 +688,9 @@ False
 
 ### Nintendo 3DS
 
-![Nintendo 3DS](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//image.png)
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//image.png" alt="Nintendo 3DS" height="300">
+</picture>
 
 #### Functions
 
@@ -1006,17 +1012,23 @@ False
 
 ##### Nintendo 3DS
 
-![Nintendo 3DS](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//image.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//image.png" alt="Nintendo 3DS" height="200"/>
+</picture>
 
 ##### Circle Pad Pro
 
-![Circle Pad Pro](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//circlepro.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//circlepro.png" alt="Circle Pad Pro" height="200"/>
+</picture>
 
 </details>
 
 ### Nintendo 3DS XL
 
-![Nintendo 3DS XL](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//image.png)
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//image.png" alt="Nintendo 3DS XL" height="300">
+</picture>
 
 #### Functions
 
@@ -1338,17 +1350,23 @@ False
 
 ##### Nintendo 3DS XL
 
-![Nintendo 3DS XL](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//image.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//image.png" alt="Nintendo 3DS XL" height="200"/>
+</picture>
 
 ##### Circle Pad Pro XL
 
-![Circle Pad Pro XL](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//circlepro.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//circlepro.png" alt="Circle Pad Pro XL" height="200"/>
+</picture>
 
 </details>
 
 ### New Nintendo 3DS
 
-![New Nintendo 3DS](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_new//image.png)
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_new//image.png" alt="New Nintendo 3DS" height="300">
+</picture>
 
 *More information: https://fs-prod-cdn.nintendo-europe.com/media/downloads/support_1/new_nintendo_3ds/NewNintendo3DS_NewNintendo3DSXL_OperationsManual_UKV.pdf*
 
@@ -1710,7 +1728,9 @@ False
 
 ### New Nintendo 3DS XL
 
-![New Nintendo 3DS XL](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_newll//image.png)
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_newll//image.png" alt="New Nintendo 3DS XL" height="300">
+</picture>
 
 *More information: https://fs-prod-cdn.nintendo-europe.com/media/downloads/support_1/new_nintendo_3ds/NewNintendo3DS_NewNintendo3DSXL_OperationsManual_UKV.pdf*
 
@@ -2074,6 +2094,493 @@ False
 
 </details>
 
+# Leverless Controllers
+
+*Controllers whose goal is to mimic the layout of a keyboard while being used on a console or in a local multiplayer environment. Traditionally refers to a controller with an arcade stick layout but which removes the digital stick in favor of directional buttons (e.g. Hitbox, Snack Box Micro) but can also refer to other some other all-button alternatives such as the B0XX.*
+
+<details>
+
+## Keybox
+
+<details>
+
+### Keybox Fusion
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/fusion//image.png" alt="Keybox Fusion" height="300">
+</picture>
+
+#### Functions
+
+<details>
+
+
+##### `2_4ghz`
+False
+
+##### `accelerometer`
+False
+
+##### `action_buttons`
+
+<details>
+
+
+###### `0`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+△
+
+
+</details>
+
+###### `1`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+◯
+
+
+</details>
+
+###### `2`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+□
+
+
+</details>
+
+###### `3`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+✕
+
+
+</details>
+
+###### `4`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+L1
+
+
+</details>
+
+###### `5`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+R1
+
+
+</details>
+
+###### `6`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+L2
+
+
+</details>
+
+###### `7`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+R2
+
+
+</details>
+
+###### `8`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+L3
+
+
+</details>
+
+###### `9`
+
+<details>
+
+
+####### `analog`
+False
+
+####### `name`
+R3
+
+
+</details>
+
+
+</details>
+
+
+##### `analog_sticks`
+None
+
+##### `bluetooth`
+False
+
+##### `cable`
+
+<details>
+
+
+###### `interface`
+USB-C
+
+###### `removable`
+True
+
+
+</details>
+
+
+##### `digital_sticks`
+None
+
+##### `digital_to_analog_conversion`
+
+<details>
+
+
+###### `0`
+
+<details>
+
+
+####### `emulated_analog`
+Left Stick
+
+####### `modifier_buttons`
+None
+
+####### `type`
+8_way
+
+
+</details>
+
+###### `1`
+
+<details>
+
+
+####### `emulated_analog`
+Right Stick
+
+####### `modifier_buttons`
+None
+
+####### `type`
+8_way
+
+
+</details>
+
+###### `2`
+
+<details>
+
+
+####### `emulated_analog`
+L2
+
+####### `modifier_buttons`
+None
+
+####### `type`
+button
+
+
+</details>
+
+###### `3`
+
+<details>
+
+
+####### `emulated_analog`
+R2
+
+####### `modifier_buttons`
+None
+
+####### `type`
+button
+
+
+</details>
+
+
+</details>
+
+
+##### `directional_buttons`
+
+<details>
+
+
+###### `0`
+
+<details>
+
+
+####### `set`
+
+<details>
+
+
+######## `0`
+Up
+
+######## `1`
+Down
+
+######## `2`
+Left
+
+######## `3`
+Right
+
+
+</details>
+
+
+####### `socd_prevention`
+
+<details>
+
+
+######## `hardware`
+False
+
+######## `software`
+
+<details>
+
+
+######### `left_right`
+
+<details>
+
+
+########## `0`
+neutral
+
+########## `1`
+last_input
+
+########## `2`
+disable
+
+
+</details>
+
+
+######### `up_down`
+
+<details>
+
+
+########## `0`
+neutral
+
+########## `1`
+up
+
+########## `2`
+last_input
+
+########## `3`
+disable
+
+
+</details>
+
+
+
+</details>
+
+
+
+</details>
+
+
+
+</details>
+
+
+</details>
+
+
+##### `extension_ports`
+None
+
+##### `gyroscope`
+False
+
+##### `headset_port`
+False
+
+##### `ir_reciever`
+False
+
+##### `macro`
+False
+
+##### `menu_buttons`
+
+<details>
+
+
+###### `0`
+Options
+
+
+</details>
+
+
+##### `microphone`
+False
+
+##### `native_consoles`
+
+<details>
+
+
+###### `0`
+ps4
+
+###### `1`
+ps5
+
+###### `2`
+nsw
+
+###### `3`
+ps3
+
+
+</details>
+
+
+##### `other_buttons`
+None
+
+##### `pc_steaminput`
+True
+
+##### `pc_xinput`
+False
+
+##### `rumble`
+None
+
+##### `speaker`
+False
+
+##### `system_buttons`
+
+<details>
+
+
+###### `0`
+Share
+
+
+</details>
+
+
+##### `touch_screens`
+None
+
+##### `trackpads`
+None
+
+##### `turbo`
+False
+
+
+</details>
+
+#### Variants
+
+<details>
+
+##### Regular Layout
+
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/fusion//image.png" alt="Regular Layout" height="200"/>
+</picture>
+
+##### Mirrored
+
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/fusion//mirror.png" alt="Mirrored" height="200"/>
+</picture>
+
+</details>
+
+</details>
+
+</details>
+
 # Pads
 
 *Traditional controllers, as seen shipped with consoles like the Sony PlayStation 5, Microsoft Xbox Series X|S or the Nintendo Switch, or 3rd-party alternatives resembling said controllers*
@@ -2086,7 +2593,9 @@ False
 
 ### 8BitDo Lite
 
-![8BitDo Lite](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/8bitdo/lite//image.png)
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/8bitdo/lite//image.png" alt="8BitDo Lite" height="300">
+</picture>
 
 *More information: https://download.8bitdo.com/Manual/Controller/Lite/Lite_Manual.pdf*
 
@@ -2565,7 +3074,9 @@ True
 
 ### Pokken Tournament Pro Pad
 
-![Pokken Tournament Pro Pad](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/hori/pokken//image.png)
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/hori/pokken//image.png" alt="Pokken Tournament Pro Pad" height="300">
+</picture>
 
 #### Functions
 
@@ -2862,7 +3373,9 @@ False
 
 ### Microsoft Xbox Wireless Controller (Xbox Series X|S variant)
 
-![Microsoft Xbox Wireless Controller (Xbox Series X|S variant)](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/microsoft/series//image.png)
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/microsoft/series//image.png" alt="Microsoft Xbox Wireless Controller (Xbox Series X|S variant)" height="300">
+</picture>
 
 #### Functions
 
@@ -3217,7 +3730,9 @@ False
 
 ### Nintendo GameCube Controller
 
-![Nintendo GameCube Controller](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/gcn//image.png)
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/gcn//image.png" alt="Nintendo GameCube Controller" height="300">
+</picture>
 
 *More information: https://archive.org/details/scan-20210215-1*
 
@@ -3530,7 +4045,9 @@ False
 
 ### Nintendo Switch Joy-Con
 
-![Nintendo Switch Joy-Con](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//image.png)
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//image.png" alt="Nintendo Switch Joy-Con" height="300">
+</picture>
 
 #### Functions
 
@@ -3927,37 +4444,53 @@ False
 
 ##### Joy-Con Pair
 
-![Joy-Con Pair](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//image.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//image.png" alt="Joy-Con Pair" height="200"/>
+</picture>
 
 ##### Joy-Con Grip
 
-![Joy-Con Grip](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//grip.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//grip.png" alt="Joy-Con Grip" height="200"/>
+</picture>
 
 ##### Joy-Con (L)
 
-![Joy-Con (L)](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//left.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//left.png" alt="Joy-Con (L)" height="200"/>
+</picture>
 
 ##### Joy-Con (R)
 
-![Joy-Con (R)](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//right.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//right.png" alt="Joy-Con (R)" height="200"/>
+</picture>
 
 ##### Portable Mode
 
-![Portable Mode](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//portable.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//portable.png" alt="Portable Mode" height="200"/>
+</picture>
 
 ##### Ring-Con
 
-![Ring-Con](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//ring.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//ring.png" alt="Ring-Con" height="200"/>
+</picture>
 
 ##### Leg Strap
 
-![Leg Strap](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//leg.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//leg.png" alt="Leg Strap" height="200"/>
+</picture>
 
 </details>
 
 ### Nintendo Switch Pro Controller
 
-![Nintendo Switch Pro Controller](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/procon//image.png)
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/procon//image.png" alt="Nintendo Switch Pro Controller" height="300">
+</picture>
 
 #### Functions
 
@@ -4303,7 +4836,9 @@ False
 
 ### Nintendo Wii Remote
 
-![Nintendo Wii Remote](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiimote//image.png)
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiimote//image.png" alt="Nintendo Wii Remote" height="300">
+</picture>
 
 *More information: https://archive.org/details/wii-u-operations-manual*
 
@@ -4556,33 +5091,47 @@ False
 
 ##### Wii Remote
 
-![Wii Remote](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiimote//image.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiimote//image.png" alt="Wii Remote" height="200"/>
+</picture>
 
 ##### Wii Remote + Nunchuck
 
-![Wii Remote + Nunchuck](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiimote//nunchuck.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiimote//nunchuck.png" alt="Wii Remote + Nunchuck" height="200"/>
+</picture>
 
 ##### Wii Remote + Wii Motion Plus
 
-![Wii Remote + Wii Motion Plus](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiimote//motionplus.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiimote//motionplus.png" alt="Wii Remote + Wii Motion Plus" height="200"/>
+</picture>
 
 ##### Wii Remote Plus
 
-![Wii Remote Plus](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiimote//remoteplus.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiimote//remoteplus.png" alt="Wii Remote Plus" height="200"/>
+</picture>
 
 ##### Wii Classic Controller
 
-![Wii Classic Controller](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiimote//classic.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiimote//classic.png" alt="Wii Classic Controller" height="200"/>
+</picture>
 
 ##### Wii Classic Controller Pro
 
-![Wii Classic Controller Pro](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiimote//classicpro.png)
+<picture>
+<img src"https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiimote//classicpro.png" alt="Wii Classic Controller Pro" height="200"/>
+</picture>
 
 </details>
 
 ### Wii U Gamepad
 
-![Wii U Gamepad](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiiugamepad//image.png)
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiiugamepad//image.png" alt="Wii U Gamepad" height="300">
+</picture>
 
 *More information: https://archive.org/details/wii-u-operations-manual*
 
@@ -4956,7 +5505,9 @@ False
 
 ### Wii U Pro Controller
 
-![Wii U Pro Controller](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiiupro//image.png)
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/wiiupro//image.png" alt="Wii U Pro Controller" height="300">
+</picture>
 
 *More information: https://archive.org/details/wii-u-operations-manual*
 
@@ -5298,7 +5849,9 @@ False
 
 ### Steam Controller
 
-![Steam Controller](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/valve/steam_controller//image.png)
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/valve/steam_controller//image.png" alt="Steam Controller" height="300">
+</picture>
 
 #### Functions
 
@@ -5622,487 +6175,6 @@ Right Trackpad
 ##### `turbo`
 False
 
-
-</details>
-
-</details>
-
-</details>
-
-# Leverless Controllers
-
-*Controllers whose goal is to mimic the layout of a keyboard while being used on a console or in a local multiplayer environment. Traditionally refers to a controller with an arcade stick layout but which removes the digital stick in favor of directional buttons (e.g. Hitbox, Snack Box Micro) but can also refer to other some other all-button alternatives such as the B0XX.*
-
-<details>
-
-## Keybox
-
-<details>
-
-### Keybox Fusion
-
-![Keybox Fusion](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/fusion//image.png)
-
-#### Functions
-
-<details>
-
-
-##### `2_4ghz`
-False
-
-##### `accelerometer`
-False
-
-##### `action_buttons`
-
-<details>
-
-
-###### `0`
-
-<details>
-
-
-####### `analog`
-False
-
-####### `name`
-△
-
-
-</details>
-
-###### `1`
-
-<details>
-
-
-####### `analog`
-False
-
-####### `name`
-◯
-
-
-</details>
-
-###### `2`
-
-<details>
-
-
-####### `analog`
-False
-
-####### `name`
-□
-
-
-</details>
-
-###### `3`
-
-<details>
-
-
-####### `analog`
-False
-
-####### `name`
-✕
-
-
-</details>
-
-###### `4`
-
-<details>
-
-
-####### `analog`
-False
-
-####### `name`
-L1
-
-
-</details>
-
-###### `5`
-
-<details>
-
-
-####### `analog`
-False
-
-####### `name`
-R1
-
-
-</details>
-
-###### `6`
-
-<details>
-
-
-####### `analog`
-False
-
-####### `name`
-L2
-
-
-</details>
-
-###### `7`
-
-<details>
-
-
-####### `analog`
-False
-
-####### `name`
-R2
-
-
-</details>
-
-###### `8`
-
-<details>
-
-
-####### `analog`
-False
-
-####### `name`
-L3
-
-
-</details>
-
-###### `9`
-
-<details>
-
-
-####### `analog`
-False
-
-####### `name`
-R3
-
-
-</details>
-
-
-</details>
-
-
-##### `analog_sticks`
-None
-
-##### `bluetooth`
-False
-
-##### `cable`
-
-<details>
-
-
-###### `interface`
-USB-C
-
-###### `removable`
-True
-
-
-</details>
-
-
-##### `digital_sticks`
-None
-
-##### `digital_to_analog_conversion`
-
-<details>
-
-
-###### `0`
-
-<details>
-
-
-####### `emulated_analog`
-Left Stick
-
-####### `modifier_buttons`
-None
-
-####### `type`
-8_way
-
-
-</details>
-
-###### `1`
-
-<details>
-
-
-####### `emulated_analog`
-Right Stick
-
-####### `modifier_buttons`
-None
-
-####### `type`
-8_way
-
-
-</details>
-
-###### `2`
-
-<details>
-
-
-####### `emulated_analog`
-L2
-
-####### `modifier_buttons`
-None
-
-####### `type`
-button
-
-
-</details>
-
-###### `3`
-
-<details>
-
-
-####### `emulated_analog`
-R2
-
-####### `modifier_buttons`
-None
-
-####### `type`
-button
-
-
-</details>
-
-
-</details>
-
-
-##### `directional_buttons`
-
-<details>
-
-
-###### `0`
-
-<details>
-
-
-####### `set`
-
-<details>
-
-
-######## `0`
-Up
-
-######## `1`
-Down
-
-######## `2`
-Left
-
-######## `3`
-Right
-
-
-</details>
-
-
-####### `socd_prevention`
-
-<details>
-
-
-######## `hardware`
-False
-
-######## `software`
-
-<details>
-
-
-######### `left_right`
-
-<details>
-
-
-########## `0`
-neutral
-
-########## `1`
-last_input
-
-########## `2`
-disable
-
-
-</details>
-
-
-######### `up_down`
-
-<details>
-
-
-########## `0`
-neutral
-
-########## `1`
-up
-
-########## `2`
-last_input
-
-########## `3`
-disable
-
-
-</details>
-
-
-
-</details>
-
-
-
-</details>
-
-
-
-</details>
-
-
-</details>
-
-
-##### `extension_ports`
-None
-
-##### `gyroscope`
-False
-
-##### `headset_port`
-False
-
-##### `ir_reciever`
-False
-
-##### `macro`
-False
-
-##### `menu_buttons`
-
-<details>
-
-
-###### `0`
-Options
-
-
-</details>
-
-
-##### `microphone`
-False
-
-##### `native_consoles`
-
-<details>
-
-
-###### `0`
-ps4
-
-###### `1`
-ps5
-
-###### `2`
-nsw
-
-###### `3`
-ps3
-
-
-</details>
-
-
-##### `other_buttons`
-None
-
-##### `pc_steaminput`
-True
-
-##### `pc_xinput`
-False
-
-##### `rumble`
-None
-
-##### `speaker`
-False
-
-##### `system_buttons`
-
-<details>
-
-
-###### `0`
-Share
-
-
-</details>
-
-
-##### `touch_screens`
-None
-
-##### `trackpads`
-None
-
-##### `turbo`
-False
-
-
-</details>
-
-#### Variants
-
-<details>
-
-##### Regular Layout
-
-![Regular Layout](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/fusion//image.png)
-
-##### Mirrored
-
-![Mirrored](https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/fusion//mirror.png)
 
 </details>
 
