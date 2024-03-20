@@ -626,8 +626,8 @@
 
 ##### Menu Buttons
 
-- -
-- +
+- ➖
+- ➕
 
 ##### System Buttons
 
@@ -674,10 +674,10 @@
 
 ## Hori
 
-### Pokken Tournament Pro Pad
+### Pokkén Tournament Pro Pad
 
 <picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/hori/pokken//image.png" alt="Pokken Tournament Pro Pad" height="250">
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/hori/pokken//image.png" alt="Pokkén Tournament Pro Pad" height="250">
 </picture>
 
 #### Native console compatibility
@@ -717,8 +717,8 @@
 
 ##### Menu Buttons
 
-- -
-- +
+- ➖
+- ➕
 
 ##### Cable
 
@@ -973,8 +973,8 @@
 
 ##### Menu Buttons
 
-- -
-- +
+- ➖
+- ➕
 
 ##### System Buttons
 
@@ -1105,8 +1105,8 @@
 
 ##### Menu Buttons
 
-- -
-- +
+- ➖
+- ➕
 
 ##### System Buttons
 
@@ -1185,8 +1185,8 @@
 
 ##### Menu Buttons
 
-- -
-- +
+- ➖
+- ➕
 
 ##### System Buttons
 
@@ -1312,8 +1312,8 @@
 
 ##### Menu Buttons
 
-- -
-- +
+- ➖
+- ➕
 
 ##### System Buttons
 
@@ -1405,8 +1405,8 @@
 
 ##### Menu Buttons
 
-- -
-- +
+- ➖
+- ➕
 
 ##### System Buttons
 
