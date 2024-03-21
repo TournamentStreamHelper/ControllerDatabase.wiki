@@ -1210,7 +1210,7 @@
 | Headset Port | ❌ |
 | Speaker | ✔️ |
 | Microphone | ❌ |
-| Rumble | Enhanced |
+| Rumble | Standard |
 | Bluetooth | ✔️ |
 | 2.4GHz Wireless | ❌ |
 | XInput | ❌ |
@@ -1345,7 +1345,7 @@
 | Headset Port | ✔️ |
 | Speaker | ✔️ |
 | Microphone | ✔️ |
-| Rumble | Enhanced |
+| Rumble | Standard |
 | Bluetooth | ❌ |
 | 2.4GHz Wireless | ❌ |
 | XInput | ❌ |
@@ -1430,7 +1430,7 @@
 | Headset Port | ❌ |
 | Speaker | ❌ |
 | Microphone | ❌ |
-| Rumble | Enhanced |
+| Rumble | Standard |
 | Bluetooth | ✔️ |
 | 2.4GHz Wireless | ❌ |
 | XInput | ❌ |
