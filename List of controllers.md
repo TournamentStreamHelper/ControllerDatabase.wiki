@@ -1,556 +1,3 @@
-# Consoles
-
-*Any video game console, computer or phone being used as a portable system with its own set of controls, or as a controller for another console*
-
-## Nintendo
-
-### Nintendo 2DS
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/2ds//image.png" alt="Nintendo 2DS" height="250">
-</picture>
-
-#### Functions
-
-<details>
-
-##### Analog Sticks
-
-| Name | Clickable |
-| :---: | :---: |
-| Circle Pad | ❌ |
-
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ✔️
-- Software SOCD Cleaning: ❌
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| A | ❌ |
-| B | ❌ |
-| X | ❌ |
-| Y | ❌ |
-| L | ❌ |
-| R | ❌ |
-
-##### Menu Buttons
-
-- Start
-- Select
-
-##### System Buttons
-
-- Home
-
-##### Other Buttons
-
-- Power
-- Volume Slider
-
-##### Touch Screens
-
-| Index | Resolution | Type |
-| :---: | :---: | :---: |
-| 1 | 320x240 | Resistive |
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ✔️ |
-| Gyroscope | ✔️ |
-| IR Reciever | ✔️ |
-| Extension Ports | 0 |
-| Headset Port | ✔️ |
-| Speaker | ✔️ |
-| Microphone | ✔️ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ❌ |
-
-</details>
-
-### New Nintendo 2DS XL
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/2ds_ll//image.png" alt="New Nintendo 2DS XL" height="250">
-</picture>
-
-*More information: https://fs-prod-cdn.nintendo-europe.com/media/downloads/support_1/new_nintendo_3ds/NewNintendo2DSXL_OperationsManual_UKV.pdf*
-
-#### Functions
-
-<details>
-
-##### Analog Sticks
-
-| Name | Clickable |
-| :---: | :---: |
-| Circle Pad | ❌ |
-| C-Stick | ❌ |
-
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ✔️
-- Software SOCD Cleaning: ❌
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| A | ❌ |
-| B | ❌ |
-| X | ❌ |
-| Y | ❌ |
-| L | ❌ |
-| R | ❌ |
-| ZL | ❌ |
-| ZR | ❌ |
-
-##### Menu Buttons
-
-- Start
-- Select
-
-##### System Buttons
-
-- Home
-
-##### Other Buttons
-
-- Power
-- Volume Slider
-
-##### Touch Screens
-
-| Index | Resolution | Type |
-| :---: | :---: | :---: |
-| 1 | 320x240 | Resistive |
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ✔️ |
-| Gyroscope | ✔️ |
-| IR Reciever | ✔️ |
-| Extension Ports | 0 |
-| Headset Port | ✔️ |
-| Speaker | ✔️ |
-| Microphone | ✔️ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ❌ |
-
-</details>
-
-### Nintendo 3DS
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//image.png" alt="Nintendo 3DS" height="250">
-</picture>
-
-#### Functions
-
-<details>
-
-##### Analog Sticks
-
-| Name | Clickable |
-| :---: | :---: |
-| Circle Pad | ❌ |
-
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ✔️
-- Software SOCD Cleaning: ❌
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| A | ❌ |
-| B | ❌ |
-| X | ❌ |
-| Y | ❌ |
-| L | ❌ |
-| R | ❌ |
-
-##### Menu Buttons
-
-- Start
-- Select
-
-##### System Buttons
-
-- Home
-
-##### Other Buttons
-
-- Power
-- 3D Slider
-- Wireless Switch
-
-##### Touch Screens
-
-| Index | Resolution | Type |
-| :---: | :---: | :---: |
-| 1 | 320x240 | Resistive |
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ✔️ |
-| Gyroscope | ✔️ |
-| IR Reciever | ✔️ |
-| Extension Ports | 0 |
-| Headset Port | ✔️ |
-| Speaker | ✔️ |
-| Microphone | ✔️ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ❌ |
-
-</details>
-
-#### Variants
-
-<details>
-
-##### Nintendo 3DS
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//image.png" alt="Nintendo 3DS" height="150"/>
-</picture>
-
-##### Circle Pad Pro
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//circlepro.png" alt="Circle Pad Pro" height="150"/>
-</picture>
-
-</details>
-
-### Nintendo 3DS XL
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//image.png" alt="Nintendo 3DS XL" height="250">
-</picture>
-
-#### Functions
-
-<details>
-
-##### Analog Sticks
-
-| Name | Clickable |
-| :---: | :---: |
-| Circle Pad | ❌ |
-
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ✔️
-- Software SOCD Cleaning: ❌
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| A | ❌ |
-| B | ❌ |
-| X | ❌ |
-| Y | ❌ |
-| L | ❌ |
-| R | ❌ |
-
-##### Menu Buttons
-
-- Start
-- Select
-
-##### System Buttons
-
-- Home
-
-##### Other Buttons
-
-- Power
-- 3D Slider
-- Wireless Switch
-
-##### Touch Screens
-
-| Index | Resolution | Type |
-| :---: | :---: | :---: |
-| 1 | 320x240 | Resistive |
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ✔️ |
-| Gyroscope | ✔️ |
-| IR Reciever | ✔️ |
-| Extension Ports | 0 |
-| Headset Port | ✔️ |
-| Speaker | ✔️ |
-| Microphone | ✔️ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ❌ |
-
-</details>
-
-#### Variants
-
-<details>
-
-##### Nintendo 3DS XL
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//image.png" alt="Nintendo 3DS XL" height="150"/>
-</picture>
-
-##### Circle Pad Pro XL
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//circlepro.png" alt="Circle Pad Pro XL" height="150"/>
-</picture>
-
-</details>
-
-### New Nintendo 3DS
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_new//image.png" alt="New Nintendo 3DS" height="250">
-</picture>
-
-*More information: https://fs-prod-cdn.nintendo-europe.com/media/downloads/support_1/new_nintendo_3ds/NewNintendo3DS_NewNintendo3DSXL_OperationsManual_UKV.pdf*
-
-#### Functions
-
-<details>
-
-##### Analog Sticks
-
-| Name | Clickable |
-| :---: | :---: |
-| Circle Pad | ❌ |
-| C-Stick | ❌ |
-
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ✔️
-- Software SOCD Cleaning: ❌
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| A | ❌ |
-| B | ❌ |
-| X | ❌ |
-| Y | ❌ |
-| L | ❌ |
-| R | ❌ |
-| ZL | ❌ |
-| ZR | ❌ |
-
-##### Menu Buttons
-
-- Start
-- Select
-
-##### System Buttons
-
-- Home
-
-##### Other Buttons
-
-- Power
-- 3D Slider
-- Volume Slider
-
-##### Touch Screens
-
-| Index | Resolution | Type |
-| :---: | :---: | :---: |
-| 1 | 320x240 | Resistive |
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ✔️ |
-| Gyroscope | ✔️ |
-| IR Reciever | ✔️ |
-| Extension Ports | 0 |
-| Headset Port | ✔️ |
-| Speaker | ✔️ |
-| Microphone | ✔️ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ❌ |
-
-</details>
-
-### New Nintendo 3DS XL
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_newll//image.png" alt="New Nintendo 3DS XL" height="250">
-</picture>
-
-*More information: https://fs-prod-cdn.nintendo-europe.com/media/downloads/support_1/new_nintendo_3ds/NewNintendo3DS_NewNintendo3DSXL_OperationsManual_UKV.pdf*
-
-#### Functions
-
-<details>
-
-##### Analog Sticks
-
-| Name | Clickable |
-| :---: | :---: |
-| Circle Pad | ❌ |
-| C-Stick | ❌ |
-
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ✔️
-- Software SOCD Cleaning: ❌
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| A | ❌ |
-| B | ❌ |
-| X | ❌ |
-| Y | ❌ |
-| L | ❌ |
-| R | ❌ |
-| ZL | ❌ |
-| ZR | ❌ |
-
-##### Menu Buttons
-
-- Start
-- Select
-
-##### System Buttons
-
-- Home
-
-##### Other Buttons
-
-- Power
-- 3D Slider
-- Volume Slider
-
-##### Touch Screens
-
-| Index | Resolution | Type |
-| :---: | :---: | :---: |
-| 1 | 320x240 | Resistive |
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ✔️ |
-| Gyroscope | ✔️ |
-| IR Reciever | ✔️ |
-| Extension Ports | 0 |
-| Headset Port | ✔️ |
-| Speaker | ✔️ |
-| Microphone | ✔️ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ❌ |
-
-</details>
-
 # Pads
 
 *Traditional controllers, as seen shipped with consoles like the Sony PlayStation 5, Microsoft Xbox Series X|S or the Nintendo Switch, or 3rd-party alternatives resembling said controllers*
@@ -666,6 +113,101 @@
 | Microphone | ❌ |
 | Rumble | ❌ |
 | Bluetooth | ✔️ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ✔️ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
+## Hand Held Legend
+
+### ProGCC 3
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/handheldlegend/progcc//image.png" alt="ProGCC 3" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Nintendo 64
+- Nintendo Entertainment System / Famicom
+- Nintendo GameCube
+- Nintendo Switch
+- Super Nintendo Entertainment System / Super Famicom
+- Nintendo Wii
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Left Stick | ✔️ |
+| Right Stick | ✔️ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L | ❌ |
+| R | ❌ |
+| ZL | ❌ |
+| ZR | ❌ |
+
+##### Menu Buttons
+
+- ➖
+- ➕
+
+##### System Buttons
+
+- Capture
+- Home
+
+##### Other Buttons
+
+- Sync
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ✔️ |
+| Gyroscope | ✔️ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | Standard |
+| Bluetooth | ❌ |
 | 2.4GHz Wireless | ❌ |
 | XInput | ✔️ |
 | Steam Input Compatibility | ✔️ |
@@ -1510,6 +1052,559 @@
 | 2.4GHz Wireless | ❌ |
 | XInput | ❌ |
 | Steam Input Compatibility | ✔️ |
+
+</details>
+
+# Consoles
+
+*Any video game console, computer or phone being used as a portable system with its own set of controls, or as a controller for another console*
+
+## Nintendo
+
+### Nintendo 2DS
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/2ds//image.png" alt="Nintendo 2DS" height="250">
+</picture>
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Circle Pad | ❌ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L | ❌ |
+| R | ❌ |
+
+##### Menu Buttons
+
+- Start
+- Select
+
+##### System Buttons
+
+- Home
+
+##### Other Buttons
+
+- Power
+- Volume Slider
+
+##### Touch Screens
+
+| Index | Resolution | Type |
+| :---: | :---: | :---: |
+| 1 | 320x240 | Resistive |
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ✔️ |
+| Gyroscope | ✔️ |
+| IR Reciever | ✔️ |
+| Extension Ports | 0 |
+| Headset Port | ✔️ |
+| Speaker | ✔️ |
+| Microphone | ✔️ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
+### New Nintendo 2DS XL
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/2ds_ll//image.png" alt="New Nintendo 2DS XL" height="250">
+</picture>
+
+*More information: https://fs-prod-cdn.nintendo-europe.com/media/downloads/support_1/new_nintendo_3ds/NewNintendo2DSXL_OperationsManual_UKV.pdf*
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Circle Pad | ❌ |
+| C-Stick | ❌ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L | ❌ |
+| R | ❌ |
+| ZL | ❌ |
+| ZR | ❌ |
+
+##### Menu Buttons
+
+- Start
+- Select
+
+##### System Buttons
+
+- Home
+
+##### Other Buttons
+
+- Power
+- Volume Slider
+
+##### Touch Screens
+
+| Index | Resolution | Type |
+| :---: | :---: | :---: |
+| 1 | 320x240 | Resistive |
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ✔️ |
+| Gyroscope | ✔️ |
+| IR Reciever | ✔️ |
+| Extension Ports | 0 |
+| Headset Port | ✔️ |
+| Speaker | ✔️ |
+| Microphone | ✔️ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
+### Nintendo 3DS
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//image.png" alt="Nintendo 3DS" height="250">
+</picture>
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Circle Pad | ❌ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L | ❌ |
+| R | ❌ |
+
+##### Menu Buttons
+
+- Start
+- Select
+
+##### System Buttons
+
+- Home
+
+##### Other Buttons
+
+- Power
+- 3D Slider
+- Wireless Switch
+
+##### Touch Screens
+
+| Index | Resolution | Type |
+| :---: | :---: | :---: |
+| 1 | 320x240 | Resistive |
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ✔️ |
+| Gyroscope | ✔️ |
+| IR Reciever | ✔️ |
+| Extension Ports | 0 |
+| Headset Port | ✔️ |
+| Speaker | ✔️ |
+| Microphone | ✔️ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
+#### Variants
+
+<details>
+
+##### Nintendo 3DS
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//image.png" alt="Nintendo 3DS" height="150"/>
+</picture>
+
+##### Circle Pad Pro
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//circlepro.png" alt="Circle Pad Pro" height="150"/>
+</picture>
+
+</details>
+
+### Nintendo 3DS XL
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//image.png" alt="Nintendo 3DS XL" height="250">
+</picture>
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Circle Pad | ❌ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L | ❌ |
+| R | ❌ |
+
+##### Menu Buttons
+
+- Start
+- Select
+
+##### System Buttons
+
+- Home
+
+##### Other Buttons
+
+- Power
+- 3D Slider
+- Wireless Switch
+
+##### Touch Screens
+
+| Index | Resolution | Type |
+| :---: | :---: | :---: |
+| 1 | 320x240 | Resistive |
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ✔️ |
+| Gyroscope | ✔️ |
+| IR Reciever | ✔️ |
+| Extension Ports | 0 |
+| Headset Port | ✔️ |
+| Speaker | ✔️ |
+| Microphone | ✔️ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
+#### Variants
+
+<details>
+
+##### Nintendo 3DS XL
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//image.png" alt="Nintendo 3DS XL" height="150"/>
+</picture>
+
+##### Circle Pad Pro XL
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//circlepro.png" alt="Circle Pad Pro XL" height="150"/>
+</picture>
+
+</details>
+
+### New Nintendo 3DS
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_new//image.png" alt="New Nintendo 3DS" height="250">
+</picture>
+
+*More information: https://fs-prod-cdn.nintendo-europe.com/media/downloads/support_1/new_nintendo_3ds/NewNintendo3DS_NewNintendo3DSXL_OperationsManual_UKV.pdf*
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Circle Pad | ❌ |
+| C-Stick | ❌ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L | ❌ |
+| R | ❌ |
+| ZL | ❌ |
+| ZR | ❌ |
+
+##### Menu Buttons
+
+- Start
+- Select
+
+##### System Buttons
+
+- Home
+
+##### Other Buttons
+
+- Power
+- 3D Slider
+- Volume Slider
+
+##### Touch Screens
+
+| Index | Resolution | Type |
+| :---: | :---: | :---: |
+| 1 | 320x240 | Resistive |
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ✔️ |
+| Gyroscope | ✔️ |
+| IR Reciever | ✔️ |
+| Extension Ports | 0 |
+| Headset Port | ✔️ |
+| Speaker | ✔️ |
+| Microphone | ✔️ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
+### New Nintendo 3DS XL
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_newll//image.png" alt="New Nintendo 3DS XL" height="250">
+</picture>
+
+*More information: https://fs-prod-cdn.nintendo-europe.com/media/downloads/support_1/new_nintendo_3ds/NewNintendo3DS_NewNintendo3DSXL_OperationsManual_UKV.pdf*
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Circle Pad | ❌ |
+| C-Stick | ❌ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L | ❌ |
+| R | ❌ |
+| ZL | ❌ |
+| ZR | ❌ |
+
+##### Menu Buttons
+
+- Start
+- Select
+
+##### System Buttons
+
+- Home
+
+##### Other Buttons
+
+- Power
+- 3D Slider
+- Volume Slider
+
+##### Touch Screens
+
+| Index | Resolution | Type |
+| :---: | :---: | :---: |
+| 1 | 320x240 | Resistive |
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ✔️ |
+| Gyroscope | ✔️ |
+| IR Reciever | ✔️ |
+| Extension Ports | 0 |
+| Headset Port | ✔️ |
+| Speaker | ✔️ |
+| Microphone | ✔️ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
 
 </details>
 
