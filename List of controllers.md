@@ -31,7 +31,7 @@
 
 **SOCD Cleaning**
 
-- Hardware SOCD Cleaning: ❌
+- Hardware SOCD Cleaning: ✔️
 - Software SOCD Cleaning: ❌
 ###### Set #2
 
@@ -42,7 +42,7 @@
 
 **SOCD Cleaning**
 
-- Hardware SOCD Cleaning: ❌
+- Hardware SOCD Cleaning: ✔️
 - Software SOCD Cleaning: ❌
 ###### Set #3
 
