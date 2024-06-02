@@ -843,6 +843,435 @@
 
 ## Microsoft
 
+### Xbox 360 controller
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/microsoft/360//image.png" alt="Xbox 360 controller" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Xbox 360
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Left Stick | ✔️ |
+| Right Stick | ✔️ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| LB | ❌ |
+| RB | ❌ |
+| LT | ✔️ |
+| RT | ✔️ |
+
+##### Menu Buttons
+
+- Back
+- Menu
+
+##### System Buttons
+
+- Guide
+
+##### Cable
+
+- Interface: USB-A
+- Removable: ❌
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 1 |
+| Headset Port | ✔️ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | Standard |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ✔️ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
+### Xbox 360 Wireless controller
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/microsoft/360_wireless//image.png" alt="Xbox 360 Wireless controller" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Xbox 360
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Left Stick | ✔️ |
+| Right Stick | ✔️ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| LB | ❌ |
+| RB | ❌ |
+| LT | ✔️ |
+| RT | ✔️ |
+
+##### Menu Buttons
+
+- Back
+- Menu
+
+##### System Buttons
+
+- Guide
+
+##### Other Buttons
+
+- Sync
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 1 |
+| Headset Port | ✔️ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | Standard |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ✔️ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
+### Microsoft Xbox Wireless Controller (Xbox One variant - Model 1)
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/microsoft/one//image.png" alt="Microsoft Xbox Wireless Controller (Xbox One variant - Model 1)" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Xbox One
+- Xbox Series X|S
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Left Stick | ✔️ |
+| Right Stick | ✔️ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| LB | ❌ |
+| RB | ❌ |
+| LT | ✔️ |
+| RT | ✔️ |
+
+##### Menu Buttons
+
+- Back
+- Menu
+
+##### System Buttons
+
+- Guide
+
+##### Other Buttons
+
+- Sync
+
+##### Cable
+
+- Interface: Micro USB-A
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 1 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | Standard |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ✔️ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
+### Microsoft Xbox Wireless Controller (Xbox One variant - Model 2)
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/microsoft/one_model2//image.png" alt="Microsoft Xbox Wireless Controller (Xbox One variant - Model 2)" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Xbox One
+- Xbox Series X|S
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Left Stick | ✔️ |
+| Right Stick | ✔️ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| LB | ❌ |
+| RB | ❌ |
+| LT | ✔️ |
+| RT | ✔️ |
+
+##### Menu Buttons
+
+- Back
+- Menu
+
+##### System Buttons
+
+- Guide
+
+##### Other Buttons
+
+- Sync
+
+##### Cable
+
+- Interface: Micro USB-A
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 1 |
+| Headset Port | ✔️ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | Standard |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ✔️ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
+### Microsoft Xbox Wireless Controller (Xbox One S variant)
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/microsoft/one_s//image.png" alt="Microsoft Xbox Wireless Controller (Xbox One S variant)" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Xbox One
+- Xbox Series X|S
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Left Stick | ✔️ |
+| Right Stick | ✔️ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| LB | ❌ |
+| RB | ❌ |
+| LT | ✔️ |
+| RT | ✔️ |
+
+##### Menu Buttons
+
+- Back
+- Menu
+
+##### System Buttons
+
+- Guide
+
+##### Other Buttons
+
+- Sync
+
+##### Cable
+
+- Interface: Micro USB-A
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 1 |
+| Headset Port | ✔️ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | Standard |
+| Bluetooth | ✔️ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ✔️ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
 ### Microsoft Xbox Wireless Controller (Xbox Series X|S variant)
 
 <picture>
