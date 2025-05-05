@@ -2,12 +2,14 @@
 
 - [1. [Required] Property Manufacturer > name](#name)
 
-|                           |                                                         |
-| ------------------------- | ------------------------------------------------------- |
-| **Type**                  | `object`                                                |
-| **Required**              | No                                                      |
-| **Additional properties** | [[Not allowed]](# "Additional Properties not allowed.") |
-| **Defined in**            | #/definitions/ManufacturerDefinition                    |
+**Title:** Manufacturer
+
+|                           |                                      |
+| ------------------------- | ------------------------------------ |
+| **Type**                  | `object`                             |
+| **Required**              | No                                   |
+| **Additional properties** | Not allowed                          |
+| **Defined in**            | #/definitions/ManufacturerDefinition |
 
 **Description:** Groups controllers which have the same manufacturer in a given category
 
@@ -31,4 +33,4 @@
 </details>
 
 ----------------------------------------------------------------------------------------------------------------------------
-Generated using [json-schema-for-humans](https://github.com/coveooss/json-schema-for-humans) on 2024-06-02 at 19:13:14 +0000
+Generated using [json-schema-for-humans](https://github.com/coveooss/json-schema-for-humans) on 2025-05-05 at 17:39:24 +0000

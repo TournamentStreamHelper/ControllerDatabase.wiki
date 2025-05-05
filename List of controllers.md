@@ -551,6 +551,285 @@
 
 </details>
 
+# Leverless Controllers
+
+*Controllers whose goal is to mimic the layout of a keyboard while being used on a console or in a local multiplayer environment. Traditionally refers to a controller with an arcade stick layout but which removes the digital stick in favor of directional buttons (e.g. Hitbox, Snack Box Micro) but can also refer to other some other all-button alternatives such as the B0XX.*
+
+## Keybox
+
+### Keybox Fusion
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/fusion//image.png" alt="Keybox Fusion" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Nintendo Switch
+- Sony PlayStation 3
+- Sony PlayStation 4
+- Sony PlayStation 5
+
+#### Functions
+
+<details>
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ❌
+- Software SOCD Cleaning:
+  - Left + Right: Neutral, Last Direction or Disabled
+  - Up + Down: Neutral, Always Up, Last Direction or Disabled
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| Triangle | ❌ |
+| Circle | ❌ |
+| Square | ❌ |
+| Cross | ❌ |
+| L1 | ❌ |
+| R1 | ❌ |
+| L2 | ❌ |
+| R2 | ❌ |
+| L3 | ❌ |
+| R3 | ❌ |
+
+##### Menu Buttons
+
+- Options
+
+##### System Buttons
+
+- Share
+
+##### Digital-to-Analog Conversion Features
+
+| Emulated Input | Type of conversion | Associated Modifier Buttons |
+| :---: | :---: | :---: |
+| Left Stick | 8-way Movement | 0 |
+| Right Stick | 8-way Movement | 0 |
+| L2 | Full Button Press | 0 |
+| R2 | Full Button Press | 0 |
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
+### Keybox Fusion (Mirrored)
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/fusion_mirrored//image.png" alt="Keybox Fusion (Mirrored)" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Nintendo Switch
+- Sony PlayStation 3
+- Sony PlayStation 4
+- Sony PlayStation 5
+
+#### Functions
+
+<details>
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ❌
+- Software SOCD Cleaning:
+  - Left + Right: Neutral, Last Direction or Disabled
+  - Up + Down: Neutral, Always Up, Last Direction or Disabled
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| Triangle | ❌ |
+| Circle | ❌ |
+| Square | ❌ |
+| Cross | ❌ |
+| L1 | ❌ |
+| R1 | ❌ |
+| L2 | ❌ |
+| R2 | ❌ |
+| L3 | ❌ |
+| R3 | ❌ |
+
+##### Menu Buttons
+
+- Options
+
+##### System Buttons
+
+- Share
+
+##### Digital-to-Analog Conversion Features
+
+| Emulated Input | Type of conversion | Associated Modifier Buttons |
+| :---: | :---: | :---: |
+| Left Stick | 8-way Movement | 0 |
+| Right Stick | 8-way Movement | 0 |
+| L2 | Full Button Press | 0 |
+| R2 | Full Button Press | 0 |
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
+### Keybox Impact
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/impact//image.png" alt="Keybox Impact" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Nintendo Switch
+- Sony PlayStation 3
+- Sony PlayStation 4
+- Sony PlayStation 5
+
+#### Functions
+
+<details>
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ❌
+- Software SOCD Cleaning:
+  - Left + Right: Neutral, Last Direction or Disabled
+  - Up + Down: Neutral, Always Up, Last Direction or Disabled
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| Triangle | ❌ |
+| Circle | ❌ |
+| Square | ❌ |
+| Cross | ❌ |
+| L1 | ❌ |
+| R1 | ❌ |
+| L2 | ❌ |
+| R2 | ❌ |
+| L3 | ❌ |
+| R3 | ❌ |
+
+##### Menu Buttons
+
+- Options
+
+##### System Buttons
+
+- Share
+
+##### Digital-to-Analog Conversion Features
+
+| Emulated Input | Type of conversion | Associated Modifier Buttons |
+| :---: | :---: | :---: |
+| Left Stick | 8-way Movement | 0 |
+| Right Stick | 8-way Movement | 0 |
+| L2 | Full Button Press | 0 |
+| R2 | Full Button Press | 0 |
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
 # Pads
 
 *Traditional controllers, as seen shipped with consoles like the Sony PlayStation 5, Microsoft Xbox Series X|S or the Nintendo Switch, or 3rd-party alternatives resembling said controllers*
@@ -1962,6 +2241,283 @@
 
 </details>
 
+## Sony
+
+### Sony DualShock 4 wireless controller
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/sony/dual4//image.png" alt="Sony DualShock 4 wireless controller" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Sony PlayStation 4
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Left Stick | ✔️ |
+| Right Stick | ✔️ |
+
+##### Trackpads
+
+| Name | Clickable |
+| :---: | :---: |
+| Touchpad | ✔️ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| Triangle | ❌ |
+| Circle | ❌ |
+| Square | ❌ |
+| Cross | ❌ |
+| L1 | ❌ |
+| R1 | ❌ |
+| L2 | ✔️ |
+| R2 | ✔️ |
+
+##### Menu Buttons
+
+- Options
+
+##### System Buttons
+
+- Share
+- PS
+
+##### Cable
+
+- Interface: Micro USB-A
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ✔️ |
+| Gyroscope | ✔️ |
+| IR Reciever | ❌ |
+| Extension Ports | 1 |
+| Headset Port | ✔️ |
+| Speaker | ✔️ |
+| Microphone | ✔️ |
+| Rumble | Standard |
+| Bluetooth | ✔️ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
+### Sony DualSense Edge wireless controller
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/sony/dualedge//image.png" alt="Sony DualSense Edge wireless controller" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Sony PlayStation 5
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Left Stick | ✔️ |
+| Right Stick | ✔️ |
+
+##### Trackpads
+
+| Name | Clickable |
+| :---: | :---: |
+| Touchpad | ✔️ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| Triangle | ❌ |
+| Circle | ❌ |
+| Square | ❌ |
+| Cross | ❌ |
+| L1 | ❌ |
+| R1 | ❌ |
+| L2 | ✔️ |
+| R2 | ✔️ |
+| Left Back Button | ❌ |
+| Right Back Button | ❌ |
+
+##### Menu Buttons
+
+- Options
+
+##### System Buttons
+
+- Create
+- Mute
+- PS
+
+##### Other Buttons
+
+- Fn
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ✔️ |
+| Gyroscope | ✔️ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ✔️ |
+| Speaker | ✔️ |
+| Microphone | ✔️ |
+| Rumble | Enhanced |
+| Bluetooth | ✔️ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
+### Sony DualSense wireless controller
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/sony/dualsense//image.png" alt="Sony DualSense wireless controller" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Sony PlayStation 5
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Left Stick | ✔️ |
+| Right Stick | ✔️ |
+
+##### Trackpads
+
+| Name | Clickable |
+| :---: | :---: |
+| Touchpad | ✔️ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| Triangle | ❌ |
+| Circle | ❌ |
+| Square | ❌ |
+| Cross | ❌ |
+| L1 | ❌ |
+| R1 | ❌ |
+| L2 | ✔️ |
+| R2 | ✔️ |
+
+##### Menu Buttons
+
+- Options
+
+##### System Buttons
+
+- Create
+- Mute
+- PS
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ✔️ |
+| Gyroscope | ✔️ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ✔️ |
+| Speaker | ✔️ |
+| Microphone | ✔️ |
+| Rumble | Enhanced |
+| Bluetooth | ✔️ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
 ## Valve
 
 ### Steam Controller
@@ -2031,285 +2587,6 @@
 | Microphone | ❌ |
 | Rumble | Standard |
 | Bluetooth | ✔️ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ✔️ |
-
-</details>
-
-# Leverless Controllers
-
-*Controllers whose goal is to mimic the layout of a keyboard while being used on a console or in a local multiplayer environment. Traditionally refers to a controller with an arcade stick layout but which removes the digital stick in favor of directional buttons (e.g. Hitbox, Snack Box Micro) but can also refer to other some other all-button alternatives such as the B0XX.*
-
-## Keybox
-
-### Keybox Fusion
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/fusion//image.png" alt="Keybox Fusion" height="250">
-</picture>
-
-#### Native console compatibility
-
-- Nintendo Switch
-- Sony PlayStation 3
-- Sony PlayStation 4
-- Sony PlayStation 5
-
-#### Functions
-
-<details>
-
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ❌
-- Software SOCD Cleaning:
-  - Left + Right: Neutral, Last Direction or Disabled
-  - Up + Down: Neutral, Always Up, Last Direction or Disabled
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| △ | ❌ |
-| ◯ | ❌ |
-| □ | ❌ |
-| ✕ | ❌ |
-| L1 | ❌ |
-| R1 | ❌ |
-| L2 | ❌ |
-| R2 | ❌ |
-| L3 | ❌ |
-| R3 | ❌ |
-
-##### Menu Buttons
-
-- Options
-
-##### System Buttons
-
-- Share
-
-##### Digital-to-Analog Conversion Features
-
-| Emulated Input | Type of conversion | Associated Modifier Buttons |
-| :---: | :---: | :---: |
-| Left Stick | 8-way Movement | 0 |
-| Right Stick | 8-way Movement | 0 |
-| L2 | Full Button Press | 0 |
-| R2 | Full Button Press | 0 |
-
-##### Cable
-
-- Interface: USB-C
-- Removable: ✔️
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ❌ |
-| Gyroscope | ❌ |
-| IR Reciever | ❌ |
-| Extension Ports | 0 |
-| Headset Port | ❌ |
-| Speaker | ❌ |
-| Microphone | ❌ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ✔️ |
-
-</details>
-
-### Keybox Fusion (Mirrored)
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/fusion_mirrored//image.png" alt="Keybox Fusion (Mirrored)" height="250">
-</picture>
-
-#### Native console compatibility
-
-- Nintendo Switch
-- Sony PlayStation 3
-- Sony PlayStation 4
-- Sony PlayStation 5
-
-#### Functions
-
-<details>
-
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ❌
-- Software SOCD Cleaning:
-  - Left + Right: Neutral, Last Direction or Disabled
-  - Up + Down: Neutral, Always Up, Last Direction or Disabled
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| Triangle | ❌ |
-| Circle | ❌ |
-| Square | ❌ |
-| Cross | ❌ |
-| L1 | ❌ |
-| R1 | ❌ |
-| L2 | ❌ |
-| R2 | ❌ |
-| L3 | ❌ |
-| R3 | ❌ |
-
-##### Menu Buttons
-
-- Options
-
-##### System Buttons
-
-- Share
-
-##### Digital-to-Analog Conversion Features
-
-| Emulated Input | Type of conversion | Associated Modifier Buttons |
-| :---: | :---: | :---: |
-| Left Stick | 8-way Movement | 0 |
-| Right Stick | 8-way Movement | 0 |
-| L2 | Full Button Press | 0 |
-| R2 | Full Button Press | 0 |
-
-##### Cable
-
-- Interface: USB-C
-- Removable: ✔️
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ❌ |
-| Gyroscope | ❌ |
-| IR Reciever | ❌ |
-| Extension Ports | 0 |
-| Headset Port | ❌ |
-| Speaker | ❌ |
-| Microphone | ❌ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ✔️ |
-
-</details>
-
-### Keybox Impact
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/impact//image.png" alt="Keybox Impact" height="250">
-</picture>
-
-#### Native console compatibility
-
-- Nintendo Switch
-- Sony PlayStation 3
-- Sony PlayStation 4
-- Sony PlayStation 5
-
-#### Functions
-
-<details>
-
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ❌
-- Software SOCD Cleaning:
-  - Left + Right: Neutral, Last Direction or Disabled
-  - Up + Down: Neutral, Always Up, Last Direction or Disabled
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| Triangle | ❌ |
-| Circle | ❌ |
-| Square | ❌ |
-| Cross | ❌ |
-| L1 | ❌ |
-| R1 | ❌ |
-| L2 | ❌ |
-| R2 | ❌ |
-| L3 | ❌ |
-| R3 | ❌ |
-
-##### Menu Buttons
-
-- Options
-
-##### System Buttons
-
-- Share
-
-##### Digital-to-Analog Conversion Features
-
-| Emulated Input | Type of conversion | Associated Modifier Buttons |
-| :---: | :---: | :---: |
-| Left Stick | 8-way Movement | 0 |
-| Right Stick | 8-way Movement | 0 |
-| L2 | Full Button Press | 0 |
-| R2 | Full Button Press | 0 |
-
-##### Cable
-
-- Interface: USB-C
-- Removable: ✔️
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ❌ |
-| Gyroscope | ❌ |
-| IR Reciever | ❌ |
-| Extension Ports | 0 |
-| Headset Port | ❌ |
-| Speaker | ❌ |
-| Microphone | ❌ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
 | 2.4GHz Wireless | ❌ |
 | XInput | ❌ |
 | Steam Input Compatibility | ✔️ |
