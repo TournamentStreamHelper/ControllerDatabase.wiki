@@ -1731,6 +1731,7 @@
 #### Native console compatibility
 
 - Nintendo Switch
+- Nintendo Switch 2
 
 #### Functions
 
@@ -1838,10 +1839,10 @@
 <img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//right.png" alt="Joy-Con (R)" height="150"/>
 </picture>
 
-##### Portable Mode
+##### Handheld Mode
 
 <picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//portable.png" alt="Portable Mode" height="150"/>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon//portable.png" alt="Handheld Mode" height="150"/>
 </picture>
 
 ##### Ring-Con
@@ -1858,6 +1859,133 @@
 
 </details>
 
+### Nintendo Switch 2 Joy-Con 2
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon2//image.png" alt="Nintendo Switch 2 Joy-Con 2" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Nintendo Switch 2
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Left Stick | ✔️ |
+| Right Stick | ✔️ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ❌
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L | ❌ |
+| R | ❌ |
+| ZL | ❌ |
+| ZR | ❌ |
+| SL-L | ❌ |
+| SR-L | ❌ |
+| SL-R | ❌ |
+| SR-R | ❌ |
+| GL | ❌ |
+| GR | ❌ |
+
+##### Menu Buttons
+
+- ➖
+- ➕
+
+##### System Buttons
+
+- Capture
+- Home
+- C
+
+##### Other Buttons
+
+- Sync-L
+- Sync-R
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ✔️ |
+| IR Reciever | ✔️ |
+| Extension Ports | 2 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | Enhanced |
+| Bluetooth | ✔️ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
+#### Variants
+
+<details>
+
+##### Joy-Con 2 Pair
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon2//image.png" alt="Joy-Con 2 Pair" height="150"/>
+</picture>
+
+##### Joy-Con 2 Grip
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon2//grip.png" alt="Joy-Con 2 Grip" height="150"/>
+</picture>
+
+##### Joy-Con 2 (L)
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon2//left.png" alt="Joy-Con 2 (L)" height="150"/>
+</picture>
+
+##### Joy-Con 2 (R)
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon2//right.png" alt="Joy-Con 2 (R)" height="150"/>
+</picture>
+
+##### Handheld Mode
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/joycon2//portable.png" alt="Handheld Mode" height="150"/>
+</picture>
+
+</details>
+
 ### Nintendo Switch Pro Controller
 
 <picture>
@@ -1867,6 +1995,7 @@
 #### Native console compatibility
 
 - Nintendo Switch
+- Nintendo Switch 2
 
 #### Functions
 
@@ -1936,6 +2065,97 @@
 | IR Reciever | ❌ |
 | Extension Ports | 0 |
 | Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | Enhanced |
+| Bluetooth | ✔️ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
+### Nintendo Switch 2 Pro Controller
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/procon2//image.png" alt="Nintendo Switch 2 Pro Controller" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Nintendo Switch 2
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Left Stick | ✔️ |
+| Right Stick | ✔️ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L | ❌ |
+| R | ❌ |
+| ZL | ❌ |
+| ZR | ❌ |
+| GL | ❌ |
+| GR | ❌ |
+
+##### Menu Buttons
+
+- ➖
+- ➕
+
+##### System Buttons
+
+- Capture
+- Home
+- C
+
+##### Other Buttons
+
+- Sync
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ✔️ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ✔️ |
 | Speaker | ❌ |
 | Microphone | ❌ |
 | Rumble | Enhanced |
