@@ -647,6 +647,98 @@
 
 </details>
 
+### 8BitDo M30 Wired Controller for Xbox
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/8bitdo/m30xbox//image.png" alt="8BitDo M30 Wired Controller for Xbox" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Xbox One
+- Xbox Series X|S
+
+#### Functions
+
+<details>
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| LB | ❌ |
+| LT | ❌ |
+| RB | ❌ |
+| RT | ❌ |
+| LSB | ❌ |
+| RSB | ❌ |
+
+##### Menu Buttons
+
+- Menu
+- View
+
+##### System Buttons
+
+- Guide
+- Share
+
+##### Other Buttons
+
+- Profile
+
+##### Digital-to-Analog Conversion Features
+
+| Emulated Input | Type of conversion | Associated Modifier Buttons |
+| :---: | :---: | :---: |
+| Left Stick | 8-way Movement | 0 |
+| LT | Full Button Press | 0 |
+| RT | Full Button Press | 0 |
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ✔️ |
+| Turbo | ✔️ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ✔️ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
 ## Hand Held Legend
 
 ### ProGCC 3
@@ -1034,7 +1126,7 @@
 
 ##### Menu Buttons
 
-- Back
+- View
 - Menu
 
 ##### System Buttons
@@ -1122,7 +1214,7 @@
 
 ##### Menu Buttons
 
-- Back
+- View
 - Menu
 
 ##### System Buttons
@@ -1210,7 +1302,7 @@
 
 ##### Menu Buttons
 
-- Back
+- View
 - Menu
 
 ##### System Buttons
@@ -1298,7 +1390,7 @@
 
 ##### Menu Buttons
 
-- Back
+- View
 - Menu
 
 ##### System Buttons
