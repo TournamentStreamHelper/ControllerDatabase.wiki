@@ -1510,6 +1510,94 @@
 
 </details>
 
+### Nintendo GameCube - Nintendo Classics controller for Nintendo Switch 2
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/nintendo/gcnnso//image.png" alt="Nintendo GameCube - Nintendo Classics controller for Nintendo Switch 2" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Nintendo Switch 2
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Analog Stick | ❌ |
+| C-Stick | ❌ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L | ✔️ |
+| R | ✔️ |
+| ZL | ❌ |
+| Z | ❌ |
+
+##### Menu Buttons
+
+- Start
+
+##### System Buttons
+
+- Capture
+- Home
+- C
+
+##### Other Buttons
+
+- Sync
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ✔️ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ✔️ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | Standard |
+| Bluetooth | ✔️ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
 ### Nintendo Switch Joy-Con
 
 <picture>
@@ -1950,7 +2038,7 @@
 | Bluetooth | ✔️ |
 | 2.4GHz Wireless | ❌ |
 | XInput | ❌ |
-| Steam Input Compatibility | ✔️ |
+| Steam Input Compatibility | ❌ |
 
 </details>
 
