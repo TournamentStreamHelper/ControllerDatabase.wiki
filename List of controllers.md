@@ -2965,7 +2965,7 @@
 
 | Feature | Value |
 | :---: | :---: |
-| Scroll Wheel | ❌ |
+| Scroll Wheel | ✔️ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
