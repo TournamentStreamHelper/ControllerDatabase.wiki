@@ -1,24 +1,375 @@
-# Consoles
+# Leverless Controllers
 
-*Any video game console, computer or phone being used as a portable system with its own set of controls, or as a controller for another console*
+*Controllers whose goal is to mimic the layout of a keyboard while being used on a console or in a local multiplayer environment. Traditionally refers to a controller with an arcade stick layout but which removes the digital stick in favor of directional buttons (e.g. Hitbox, Snack Box Micro) but can also refer to other some other all-button alternatives such as the B0XX.*
 
-## Nintendo
+## Generic brand
 
-### Nintendo 2DS
+### Generic leverless
 
 <picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/2ds//image.png" alt="Nintendo 2DS" height="250">
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/generic/generic//image.png" alt="Generic leverless" height="250">
 </picture>
 
 #### Functions
 
 <details>
 
-##### Analog Sticks
+##### Directional Buttons
 
-| Name | Clickable |
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ❌
+- Software SOCD Cleaning:
+  - Left + Right: Neutral, Last Direction or Disabled
+  - Up + Down: Neutral, Always Up, Last Direction or Disabled
+
+##### Action Buttons
+
+| Name | Analog |
 | :---: | :---: |
-| Circle Pad | ❌ |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| LB | ❌ |
+| LT | ❌ |
+| RB | ❌ |
+| RT | ❌ |
+
+##### Menu Buttons
+
+- Menu
+- Back
+
+##### Digital-to-Analog Conversion Features
+
+| Emulated Input | Type of conversion | Associated Modifier Buttons |
+| :---: | :---: | :---: |
+| LT | Full Button Press | 0 |
+| RT | Full Button Press | 0 |
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ❌ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
+## Keybox
+
+### Keybox Fusion
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/fusion//image.png" alt="Keybox Fusion" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Nintendo Switch
+- Sony PlayStation 3
+- Sony PlayStation 4
+- Sony PlayStation 5
+
+#### Functions
+
+<details>
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ❌
+- Software SOCD Cleaning:
+  - Left + Right: Neutral, Last Direction or Disabled
+  - Up + Down: Neutral, Always Up, Last Direction or Disabled
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| Triangle | ❌ |
+| Circle | ❌ |
+| Square | ❌ |
+| Cross | ❌ |
+| L1 | ❌ |
+| R1 | ❌ |
+| L2 | ❌ |
+| R2 | ❌ |
+| L3 | ❌ |
+| R3 | ❌ |
+
+##### Menu Buttons
+
+- Options
+
+##### System Buttons
+
+- Share
+
+##### Digital-to-Analog Conversion Features
+
+| Emulated Input | Type of conversion | Associated Modifier Buttons |
+| :---: | :---: | :---: |
+| Left Stick | 8-way Movement | 0 |
+| Right Stick | 8-way Movement | 0 |
+| L2 | Full Button Press | 0 |
+| R2 | Full Button Press | 0 |
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ❌ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
+### Keybox Fusion (Mirrored)
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/fusion_mirrored//image.png" alt="Keybox Fusion (Mirrored)" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Nintendo Switch
+- Sony PlayStation 3
+- Sony PlayStation 4
+- Sony PlayStation 5
+
+#### Functions
+
+<details>
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ❌
+- Software SOCD Cleaning:
+  - Left + Right: Neutral, Last Direction or Disabled
+  - Up + Down: Neutral, Always Up, Last Direction or Disabled
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| Triangle | ❌ |
+| Circle | ❌ |
+| Square | ❌ |
+| Cross | ❌ |
+| L1 | ❌ |
+| R1 | ❌ |
+| L2 | ❌ |
+| R2 | ❌ |
+| L3 | ❌ |
+| R3 | ❌ |
+
+##### Menu Buttons
+
+- Options
+
+##### System Buttons
+
+- Share
+
+##### Digital-to-Analog Conversion Features
+
+| Emulated Input | Type of conversion | Associated Modifier Buttons |
+| :---: | :---: | :---: |
+| Left Stick | 8-way Movement | 0 |
+| Right Stick | 8-way Movement | 0 |
+| L2 | Full Button Press | 0 |
+| R2 | Full Button Press | 0 |
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ❌ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
+### Keybox Impact
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/impact//image.png" alt="Keybox Impact" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Nintendo Switch
+- Sony PlayStation 3
+- Sony PlayStation 4
+- Sony PlayStation 5
+
+#### Functions
+
+<details>
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ❌
+- Software SOCD Cleaning:
+  - Left + Right: Neutral, Last Direction or Disabled
+  - Up + Down: Neutral, Always Up, Last Direction or Disabled
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| Triangle | ❌ |
+| Circle | ❌ |
+| Square | ❌ |
+| Cross | ❌ |
+| L1 | ❌ |
+| R1 | ❌ |
+| L2 | ❌ |
+| R2 | ❌ |
+| L3 | ❌ |
+| R3 | ❌ |
+
+##### Menu Buttons
+
+- Options
+
+##### System Buttons
+
+- Share
+
+##### Digital-to-Analog Conversion Features
+
+| Emulated Input | Type of conversion | Associated Modifier Buttons |
+| :---: | :---: | :---: |
+| Left Stick | 8-way Movement | 0 |
+| Right Stick | 8-way Movement | 0 |
+| L2 | Full Button Press | 0 |
+| R2 | Full Button Press | 0 |
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ❌ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
+# Arcade sticks
+
+*Controllers whose goal is to mimic the layout of an arcade cabinet button panel*
+
+## Generic brand
+
+### Generic arcade stick
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/arcade_stick/generic/generic//image.png" alt="Generic arcade stick" height="250">
+</picture>
+
+#### Functions
+
+<details>
 
 ##### Directional Buttons
 
@@ -42,42 +393,37 @@
 | B | ❌ |
 | X | ❌ |
 | Y | ❌ |
-| L | ❌ |
-| R | ❌ |
+| LB | ❌ |
+| LT | ❌ |
+| RB | ❌ |
+| RT | ❌ |
 
 ##### Menu Buttons
 
-- Start
-- Select
+- Menu
+- Back
 
-##### System Buttons
+##### Digital-to-Analog Conversion Features
 
-- Home
-
-##### Other Buttons
-
-- Power
-- Volume Slider
-
-##### Touch Screens
-
-| Index | Resolution | Type |
+| Emulated Input | Type of conversion | Associated Modifier Buttons |
 | :---: | :---: | :---: |
-| 1 | 320x240 | Resistive |
+| LT | Full Button Press | 0 |
+| RT | Full Button Press | 0 |
 
 ##### Other Features
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
-| Accelerometer | ✔️ |
-| Gyroscope | ✔️ |
-| IR Reciever | ✔️ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
 | Extension Ports | 0 |
-| Headset Port | ✔️ |
-| Speaker | ✔️ |
-| Microphone | ✔️ |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
 | Rumble | ❌ |
 | Bluetooth | ❌ |
 | 2.4GHz Wireless | ❌ |
@@ -86,24 +432,28 @@
 
 </details>
 
-### New Nintendo 2DS XL
+## HORI
+
+### HORI Fighting Stick α
 
 <picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/2ds_ll//image.png" alt="New Nintendo 2DS XL" height="250">
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/arcade_stick/hori/ps5alpha//image.png" alt="HORI Fighting Stick α" height="250">
 </picture>
 
-*More information: https://fs-prod-cdn.nintendo-europe.com/media/downloads/support_1/new_nintendo_3ds/NewNintendo2DSXL_OperationsManual_UKV.pdf*
+#### Native console compatibility
+
+- Sony PlayStation 4
+- Sony PlayStation 5
 
 #### Functions
 
 <details>
 
-##### Analog Sticks
+##### Trackpads
 
 | Name | Clickable |
 | :---: | :---: |
-| Circle Pad | ❌ |
-| C-Stick | ❌ |
+| Touchpad | ✔️ |
 
 ##### Directional Buttons
 
@@ -123,431 +473,62 @@
 
 | Name | Analog |
 | :---: | :---: |
-| A | ❌ |
-| B | ❌ |
-| X | ❌ |
-| Y | ❌ |
-| L | ❌ |
-| R | ❌ |
-| ZL | ❌ |
-| ZR | ❌ |
+| Triangle | ❌ |
+| Circle | ❌ |
+| Square | ❌ |
+| Cross | ❌ |
+| L1 | ❌ |
+| R1 | ❌ |
+| L2 | ❌ |
+| R2 | ❌ |
+| L3 | ❌ |
+| R3 | ❌ |
 
 ##### Menu Buttons
 
-- Start
-- Select
+- Options
 
 ##### System Buttons
 
-- Home
+- Create
 
 ##### Other Buttons
 
-- Power
-- Volume Slider
+- Function
 
-##### Touch Screens
+##### Digital-to-Analog Conversion Features
 
-| Index | Resolution | Type |
+| Emulated Input | Type of conversion | Associated Modifier Buttons |
 | :---: | :---: | :---: |
-| 1 | 320x240 | Resistive |
+| Left Stick | 8-way Movement | 0 |
+| Right Stick | 8-way Movement | 0 |
+| L2 | Full Button Press | 0 |
+| R2 | Full Button Press | 0 |
+
+##### Cable
+
+- Interface: USB-A
+- Removable: ❌
 
 ##### Other Features
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
-| Accelerometer | ✔️ |
-| Gyroscope | ✔️ |
-| IR Reciever | ✔️ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
 | Extension Ports | 0 |
-| Headset Port | ✔️ |
-| Speaker | ✔️ |
-| Microphone | ✔️ |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
 | Rumble | ❌ |
 | Bluetooth | ❌ |
 | 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ❌ |
-
-</details>
-
-### Nintendo 3DS
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//image.png" alt="Nintendo 3DS" height="250">
-</picture>
-
-#### Functions
-
-<details>
-
-##### Analog Sticks
-
-| Name | Clickable |
-| :---: | :---: |
-| Circle Pad | ❌ |
-
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ✔️
-- Software SOCD Cleaning: ❌
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| A | ❌ |
-| B | ❌ |
-| X | ❌ |
-| Y | ❌ |
-| L | ❌ |
-| R | ❌ |
-
-##### Menu Buttons
-
-- Start
-- Select
-
-##### System Buttons
-
-- Home
-
-##### Other Buttons
-
-- Power
-- 3D Slider
-- Wireless Switch
-
-##### Touch Screens
-
-| Index | Resolution | Type |
-| :---: | :---: | :---: |
-| 1 | 320x240 | Resistive |
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ✔️ |
-| Gyroscope | ✔️ |
-| IR Reciever | ✔️ |
-| Extension Ports | 0 |
-| Headset Port | ✔️ |
-| Speaker | ✔️ |
-| Microphone | ✔️ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ❌ |
-
-</details>
-
-#### Variants
-
-<details>
-
-##### Nintendo 3DS
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//image.png" alt="Nintendo 3DS" height="150"/>
-</picture>
-
-##### Circle Pad Pro
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//circlepro.png" alt="Circle Pad Pro" height="150"/>
-</picture>
-
-</details>
-
-### Nintendo 3DS XL
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//image.png" alt="Nintendo 3DS XL" height="250">
-</picture>
-
-#### Functions
-
-<details>
-
-##### Analog Sticks
-
-| Name | Clickable |
-| :---: | :---: |
-| Circle Pad | ❌ |
-
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ✔️
-- Software SOCD Cleaning: ❌
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| A | ❌ |
-| B | ❌ |
-| X | ❌ |
-| Y | ❌ |
-| L | ❌ |
-| R | ❌ |
-
-##### Menu Buttons
-
-- Start
-- Select
-
-##### System Buttons
-
-- Home
-
-##### Other Buttons
-
-- Power
-- 3D Slider
-- Wireless Switch
-
-##### Touch Screens
-
-| Index | Resolution | Type |
-| :---: | :---: | :---: |
-| 1 | 320x240 | Resistive |
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ✔️ |
-| Gyroscope | ✔️ |
-| IR Reciever | ✔️ |
-| Extension Ports | 0 |
-| Headset Port | ✔️ |
-| Speaker | ✔️ |
-| Microphone | ✔️ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ❌ |
-
-</details>
-
-#### Variants
-
-<details>
-
-##### Nintendo 3DS XL
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//image.png" alt="Nintendo 3DS XL" height="150"/>
-</picture>
-
-##### Circle Pad Pro XL
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//circlepro.png" alt="Circle Pad Pro XL" height="150"/>
-</picture>
-
-</details>
-
-### New Nintendo 3DS
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_new//image.png" alt="New Nintendo 3DS" height="250">
-</picture>
-
-*More information: https://fs-prod-cdn.nintendo-europe.com/media/downloads/support_1/new_nintendo_3ds/NewNintendo3DS_NewNintendo3DSXL_OperationsManual_UKV.pdf*
-
-#### Functions
-
-<details>
-
-##### Analog Sticks
-
-| Name | Clickable |
-| :---: | :---: |
-| Circle Pad | ❌ |
-| C-Stick | ❌ |
-
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ✔️
-- Software SOCD Cleaning: ❌
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| A | ❌ |
-| B | ❌ |
-| X | ❌ |
-| Y | ❌ |
-| L | ❌ |
-| R | ❌ |
-| ZL | ❌ |
-| ZR | ❌ |
-
-##### Menu Buttons
-
-- Start
-- Select
-
-##### System Buttons
-
-- Home
-
-##### Other Buttons
-
-- Power
-- 3D Slider
-- Volume Slider
-
-##### Touch Screens
-
-| Index | Resolution | Type |
-| :---: | :---: | :---: |
-| 1 | 320x240 | Resistive |
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ✔️ |
-| Gyroscope | ✔️ |
-| IR Reciever | ✔️ |
-| Extension Ports | 0 |
-| Headset Port | ✔️ |
-| Speaker | ✔️ |
-| Microphone | ✔️ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ❌ |
-
-</details>
-
-### New Nintendo 3DS XL
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_newll//image.png" alt="New Nintendo 3DS XL" height="250">
-</picture>
-
-*More information: https://fs-prod-cdn.nintendo-europe.com/media/downloads/support_1/new_nintendo_3ds/NewNintendo3DS_NewNintendo3DSXL_OperationsManual_UKV.pdf*
-
-#### Functions
-
-<details>
-
-##### Analog Sticks
-
-| Name | Clickable |
-| :---: | :---: |
-| Circle Pad | ❌ |
-| C-Stick | ❌ |
-
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ✔️
-- Software SOCD Cleaning: ❌
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| A | ❌ |
-| B | ❌ |
-| X | ❌ |
-| Y | ❌ |
-| L | ❌ |
-| R | ❌ |
-| ZL | ❌ |
-| ZR | ❌ |
-
-##### Menu Buttons
-
-- Start
-- Select
-
-##### System Buttons
-
-- Home
-
-##### Other Buttons
-
-- Power
-- 3D Slider
-- Volume Slider
-
-##### Touch Screens
-
-| Index | Resolution | Type |
-| :---: | :---: | :---: |
-| 1 | 320x240 | Resistive |
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ✔️ |
-| Gyroscope | ✔️ |
-| IR Reciever | ✔️ |
-| Extension Ports | 0 |
-| Headset Port | ✔️ |
-| Speaker | ✔️ |
-| Microphone | ✔️ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ❌ |
+| XInput | ✔️ |
+| Steam Input Compatibility | ✔️ |
 
 </details>
 
@@ -655,6 +636,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ✔️ |
 | Accelerometer | ❌ |
@@ -747,6 +729,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ✔️ |
 | Turbo | ✔️ |
 | Accelerometer | ❌ |
@@ -842,6 +825,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ✔️ |
@@ -916,6 +900,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
@@ -1001,6 +986,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
@@ -1083,6 +1069,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
@@ -1171,6 +1158,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
@@ -1259,6 +1247,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
@@ -1347,6 +1336,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
@@ -1436,6 +1426,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
@@ -1518,6 +1509,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
@@ -1606,6 +1598,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
@@ -1695,6 +1688,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
@@ -1834,6 +1828,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
@@ -1959,6 +1954,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
@@ -2050,6 +2046,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
@@ -2125,6 +2122,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ✔️ |
@@ -2260,6 +2258,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ✔️ |
@@ -2345,6 +2344,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
@@ -2436,6 +2436,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ✔️ |
@@ -2532,6 +2533,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ✔️ |
@@ -2622,6 +2624,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ✔️ |
@@ -2697,6 +2700,7 @@
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ✔️ |
@@ -2714,17 +2718,159 @@
 
 </details>
 
-# Arcade sticks
+# Keyboards
 
-*Controllers whose goal is to mimic the layout of an arcade cabinet button panel*
+*Input devices which can be used to type text on a computer, but may also be used for games*
 
 ## Generic brand
 
-### Generic arcade stick
+### Generic keyboard
 
 <picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/arcade_stick/generic/generic//image.png" alt="Generic arcade stick" height="250">
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/keyboard/generic/generic//image.png" alt="Generic keyboard" height="250">
 </picture>
+
+#### Functions
+
+<details>
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ❌
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| Escape | ❌ |
+| F1 | ❌ |
+| F2 | ❌ |
+| F3 | ❌ |
+| F4 | ❌ |
+| F5 | ❌ |
+| F6 | ❌ |
+| F7 | ❌ |
+| F8 | ❌ |
+| F9 | ❌ |
+| F10 | ❌ |
+| F11 | ❌ |
+| F12 | ❌ |
+| 1 | ❌ |
+| 2 | ❌ |
+| 3 | ❌ |
+| 4 | ❌ |
+| 5 | ❌ |
+| 6 | ❌ |
+| 7 | ❌ |
+| 8 | ❌ |
+| 9 | ❌ |
+| 0 | ❌ |
+| ` | ❌ |
+| - | ❌ |
+| = | ❌ |
+| [ | ❌ |
+| ] | ❌ |
+| \ | ❌ |
+| ; | ❌ |
+| ' | ❌ |
+| , | ❌ |
+| . | ❌ |
+| / | ❌ |
+| Tab | ❌ |
+| Caps Lock | ❌ |
+| L-Shift | ❌ |
+| L-Ctrl | ❌ |
+| L-Win | ❌ |
+| L-Alt | ❌ |
+| R-Shift | ❌ |
+| R-Ctrl | ❌ |
+| R-Win | ❌ |
+| R-Alt | ❌ |
+| Menu | ❌ |
+| Enter | ❌ |
+| Space | ❌ |
+| Backspace | ❌ |
+| Delete | ❌ |
+| Insert | ❌ |
+| Home | ❌ |
+| Page Up | ❌ |
+| Page Down | ❌ |
+| End | ❌ |
+| A | ❌ |
+| Z | ❌ |
+| E | ❌ |
+| R | ❌ |
+| T | ❌ |
+| Y | ❌ |
+| U | ❌ |
+| I | ❌ |
+| O | ❌ |
+| P | ❌ |
+| Q | ❌ |
+| S | ❌ |
+| D | ❌ |
+| F | ❌ |
+| G | ❌ |
+| H | ❌ |
+| J | ❌ |
+| K | ❌ |
+| L | ❌ |
+| M | ❌ |
+| W | ❌ |
+| X | ❌ |
+| C | ❌ |
+| V | ❌ |
+| B | ❌ |
+| N | ❌ |
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ❌ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
+# Accessibility controllers
+
+*Controllers specifically designed with the express goal of accessibility, such as the Xbox Adaptative Controller*
+
+## Microsoft
+
+### Microsoft Xbox Adaptive Controller
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/accessibility/microsoft/adaptive//image.png" alt="Microsoft Xbox Adaptive Controller" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Xbox One
+- Xbox Series X|S
 
 #### Functions
 
@@ -2750,206 +2896,76 @@
 | :---: | :---: |
 | A | ❌ |
 | B | ❌ |
-| X | ❌ |
-| Y | ❌ |
-| LB | ❌ |
-| LT | ❌ |
-| RB | ❌ |
-| RT | ❌ |
 
 ##### Menu Buttons
 
+- View
 - Menu
-- Back
-
-##### Digital-to-Analog Conversion Features
-
-| Emulated Input | Type of conversion | Associated Modifier Buttons |
-| :---: | :---: | :---: |
-| LT | Full Button Press | 0 |
-| RT | Full Button Press | 0 |
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ❌ |
-| Gyroscope | ❌ |
-| IR Reciever | ❌ |
-| Extension Ports | 0 |
-| Headset Port | ❌ |
-| Speaker | ❌ |
-| Microphone | ❌ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ❌ |
-
-</details>
-
-## HORI
-
-### HORI Fighting Stick α
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/arcade_stick/hori/ps5alpha//image.png" alt="HORI Fighting Stick α" height="250">
-</picture>
-
-#### Native console compatibility
-
-- Sony PlayStation 4
-- Sony PlayStation 5
-
-#### Functions
-
-<details>
-
-##### Trackpads
-
-| Name | Clickable |
-| :---: | :---: |
-| Touchpad | ✔️ |
-
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ✔️
-- Software SOCD Cleaning: ❌
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| Triangle | ❌ |
-| Circle | ❌ |
-| Square | ❌ |
-| Cross | ❌ |
-| L1 | ❌ |
-| R1 | ❌ |
-| L2 | ❌ |
-| R2 | ❌ |
-| L3 | ❌ |
-| R3 | ❌ |
-
-##### Menu Buttons
-
-- Options
 
 ##### System Buttons
 
-- Create
+- Guide
 
 ##### Other Buttons
 
-- Function
-
-##### Digital-to-Analog Conversion Features
-
-| Emulated Input | Type of conversion | Associated Modifier Buttons |
-| :---: | :---: | :---: |
-| Left Stick | 8-way Movement | 0 |
-| Right Stick | 8-way Movement | 0 |
-| L2 | Full Button Press | 0 |
-| R2 | Full Button Press | 0 |
+- Sync
 
 ##### Cable
 
-- Interface: USB-A
-- Removable: ❌
+- Interface: USB-C
+- Removable: ✔️
 
 ##### Other Features
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
 | Gyroscope | ❌ |
 | IR Reciever | ❌ |
-| Extension Ports | 0 |
-| Headset Port | ❌ |
+| Extension Ports | 1 |
+| Headset Port | ✔️ |
 | Speaker | ❌ |
 | Microphone | ❌ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
+| Rumble | Standard |
+| Bluetooth | ✔️ |
 | 2.4GHz Wireless | ❌ |
 | XInput | ✔️ |
 | Steam Input Compatibility | ✔️ |
 
 </details>
 
-# Leverless Controllers
+# Mice
 
-*Controllers whose goal is to mimic the layout of a keyboard while being used on a console or in a local multiplayer environment. Traditionally refers to a controller with an arcade stick layout but which removes the digital stick in favor of directional buttons (e.g. Hitbox, Snack Box Micro) but can also refer to other some other all-button alternatives such as the B0XX.*
+*Input devices which can be used to move a cursor on a computer’s screen in a seamless fashion, but may also be used for games*
 
 ## Generic brand
 
-### Generic leverless
+### Generic mouse
 
 <picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/generic/generic//image.png" alt="Generic leverless" height="250">
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/mouse/generic/generic//image.png" alt="Generic mouse" height="250">
 </picture>
 
 #### Functions
 
 <details>
 
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ❌
-- Software SOCD Cleaning:
-  - Left + Right: Neutral, Last Direction or Disabled
-  - Up + Down: Neutral, Always Up, Last Direction or Disabled
-
 ##### Action Buttons
 
 | Name | Analog |
 | :---: | :---: |
-| A | ❌ |
-| B | ❌ |
-| X | ❌ |
-| Y | ❌ |
-| LB | ❌ |
-| LT | ❌ |
-| RB | ❌ |
-| RT | ❌ |
-
-##### Menu Buttons
-
-- Menu
-- Back
-
-##### Digital-to-Analog Conversion Features
-
-| Emulated Input | Type of conversion | Associated Modifier Buttons |
-| :---: | :---: | :---: |
-| LT | Full Button Press | 0 |
-| RT | Full Button Press | 0 |
+| Left Click | ❌ |
+| Right Click | ❌ |
+| Scroll Wheel Click | ❌ |
 
 ##### Other Features
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
 | Accelerometer | ❌ |
@@ -2967,24 +2983,27 @@
 
 </details>
 
-## Keybox
+# Consoles
 
-### Keybox Fusion
+*Any video game console, computer or phone being used as a portable system with its own set of controls, or as a controller for another console*
+
+## Nintendo
+
+### Nintendo 2DS
 
 <picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/fusion//image.png" alt="Keybox Fusion" height="250">
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/2ds//image.png" alt="Nintendo 2DS" height="250">
 </picture>
-
-#### Native console compatibility
-
-- Nintendo Switch
-- Sony PlayStation 3
-- Sony PlayStation 4
-- Sony PlayStation 5
 
 #### Functions
 
 <details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Circle Pad | ❌ |
 
 ##### Directional Buttons
 
@@ -2997,85 +3016,80 @@
 
 **SOCD Cleaning**
 
-- Hardware SOCD Cleaning: ❌
-- Software SOCD Cleaning:
-  - Left + Right: Neutral, Last Direction or Disabled
-  - Up + Down: Neutral, Always Up, Last Direction or Disabled
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
 
 ##### Action Buttons
 
 | Name | Analog |
 | :---: | :---: |
-| Triangle | ❌ |
-| Circle | ❌ |
-| Square | ❌ |
-| Cross | ❌ |
-| L1 | ❌ |
-| R1 | ❌ |
-| L2 | ❌ |
-| R2 | ❌ |
-| L3 | ❌ |
-| R3 | ❌ |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L | ❌ |
+| R | ❌ |
 
 ##### Menu Buttons
 
-- Options
+- Start
+- Select
 
 ##### System Buttons
 
-- Share
+- Home
 
-##### Digital-to-Analog Conversion Features
+##### Other Buttons
 
-| Emulated Input | Type of conversion | Associated Modifier Buttons |
+- Power
+- Volume Slider
+
+##### Touch Screens
+
+| Index | Resolution | Type |
 | :---: | :---: | :---: |
-| Left Stick | 8-way Movement | 0 |
-| Right Stick | 8-way Movement | 0 |
-| L2 | Full Button Press | 0 |
-| R2 | Full Button Press | 0 |
-
-##### Cable
-
-- Interface: USB-C
-- Removable: ✔️
+| 1 | 320x240 | Resistive |
 
 ##### Other Features
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
-| Accelerometer | ❌ |
-| Gyroscope | ❌ |
-| IR Reciever | ❌ |
+| Accelerometer | ✔️ |
+| Gyroscope | ✔️ |
+| IR Reciever | ✔️ |
 | Extension Ports | 0 |
-| Headset Port | ❌ |
-| Speaker | ❌ |
-| Microphone | ❌ |
+| Headset Port | ✔️ |
+| Speaker | ✔️ |
+| Microphone | ✔️ |
 | Rumble | ❌ |
 | Bluetooth | ❌ |
 | 2.4GHz Wireless | ❌ |
 | XInput | ❌ |
-| Steam Input Compatibility | ✔️ |
+| Steam Input Compatibility | ❌ |
 
 </details>
 
-### Keybox Fusion (Mirrored)
+### New Nintendo 2DS XL
 
 <picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/fusion_mirrored//image.png" alt="Keybox Fusion (Mirrored)" height="250">
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/2ds_ll//image.png" alt="New Nintendo 2DS XL" height="250">
 </picture>
 
-#### Native console compatibility
-
-- Nintendo Switch
-- Sony PlayStation 3
-- Sony PlayStation 4
-- Sony PlayStation 5
+*More information: https://fs-prod-cdn.nintendo-europe.com/media/downloads/support_1/new_nintendo_3ds/NewNintendo2DSXL_OperationsManual_UKV.pdf*
 
 #### Functions
 
 <details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Circle Pad | ❌ |
+| C-Stick | ❌ |
 
 ##### Directional Buttons
 
@@ -3088,85 +3102,79 @@
 
 **SOCD Cleaning**
 
-- Hardware SOCD Cleaning: ❌
-- Software SOCD Cleaning:
-  - Left + Right: Neutral, Last Direction or Disabled
-  - Up + Down: Neutral, Always Up, Last Direction or Disabled
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
 
 ##### Action Buttons
 
 | Name | Analog |
 | :---: | :---: |
-| Triangle | ❌ |
-| Circle | ❌ |
-| Square | ❌ |
-| Cross | ❌ |
-| L1 | ❌ |
-| R1 | ❌ |
-| L2 | ❌ |
-| R2 | ❌ |
-| L3 | ❌ |
-| R3 | ❌ |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L | ❌ |
+| R | ❌ |
+| ZL | ❌ |
+| ZR | ❌ |
 
 ##### Menu Buttons
 
-- Options
+- Start
+- Select
 
 ##### System Buttons
 
-- Share
+- Home
 
-##### Digital-to-Analog Conversion Features
+##### Other Buttons
 
-| Emulated Input | Type of conversion | Associated Modifier Buttons |
+- Power
+- Volume Slider
+
+##### Touch Screens
+
+| Index | Resolution | Type |
 | :---: | :---: | :---: |
-| Left Stick | 8-way Movement | 0 |
-| Right Stick | 8-way Movement | 0 |
-| L2 | Full Button Press | 0 |
-| R2 | Full Button Press | 0 |
-
-##### Cable
-
-- Interface: USB-C
-- Removable: ✔️
+| 1 | 320x240 | Resistive |
 
 ##### Other Features
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
-| Accelerometer | ❌ |
-| Gyroscope | ❌ |
-| IR Reciever | ❌ |
+| Accelerometer | ✔️ |
+| Gyroscope | ✔️ |
+| IR Reciever | ✔️ |
 | Extension Ports | 0 |
-| Headset Port | ❌ |
-| Speaker | ❌ |
-| Microphone | ❌ |
+| Headset Port | ✔️ |
+| Speaker | ✔️ |
+| Microphone | ✔️ |
 | Rumble | ❌ |
 | Bluetooth | ❌ |
 | 2.4GHz Wireless | ❌ |
 | XInput | ❌ |
-| Steam Input Compatibility | ✔️ |
+| Steam Input Compatibility | ❌ |
 
 </details>
 
-### Keybox Impact
+### Nintendo 3DS
 
 <picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/leverless/keybox/impact//image.png" alt="Keybox Impact" height="250">
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//image.png" alt="Nintendo 3DS" height="250">
 </picture>
-
-#### Native console compatibility
-
-- Nintendo Switch
-- Sony PlayStation 3
-- Sony PlayStation 4
-- Sony PlayStation 5
 
 #### Functions
 
 <details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Circle Pad | ❌ |
 
 ##### Directional Buttons
 
@@ -3179,66 +3187,358 @@
 
 **SOCD Cleaning**
 
-- Hardware SOCD Cleaning: ❌
-- Software SOCD Cleaning:
-  - Left + Right: Neutral, Last Direction or Disabled
-  - Up + Down: Neutral, Always Up, Last Direction or Disabled
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
 
 ##### Action Buttons
 
 | Name | Analog |
 | :---: | :---: |
-| Triangle | ❌ |
-| Circle | ❌ |
-| Square | ❌ |
-| Cross | ❌ |
-| L1 | ❌ |
-| R1 | ❌ |
-| L2 | ❌ |
-| R2 | ❌ |
-| L3 | ❌ |
-| R3 | ❌ |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L | ❌ |
+| R | ❌ |
 
 ##### Menu Buttons
 
-- Options
+- Start
+- Select
 
 ##### System Buttons
 
-- Share
+- Home
 
-##### Digital-to-Analog Conversion Features
+##### Other Buttons
 
-| Emulated Input | Type of conversion | Associated Modifier Buttons |
+- Power
+- 3D Slider
+- Wireless Switch
+
+##### Touch Screens
+
+| Index | Resolution | Type |
 | :---: | :---: | :---: |
-| Left Stick | 8-way Movement | 0 |
-| Right Stick | 8-way Movement | 0 |
-| L2 | Full Button Press | 0 |
-| R2 | Full Button Press | 0 |
-
-##### Cable
-
-- Interface: USB-C
-- Removable: ✔️
+| 1 | 320x240 | Resistive |
 
 ##### Other Features
 
 | Feature | Value |
 | :---: | :---: |
+| Scroll Wheel | ❌ |
 | Macro | ❌ |
 | Turbo | ❌ |
-| Accelerometer | ❌ |
-| Gyroscope | ❌ |
-| IR Reciever | ❌ |
+| Accelerometer | ✔️ |
+| Gyroscope | ✔️ |
+| IR Reciever | ✔️ |
 | Extension Ports | 0 |
-| Headset Port | ❌ |
-| Speaker | ❌ |
-| Microphone | ❌ |
+| Headset Port | ✔️ |
+| Speaker | ✔️ |
+| Microphone | ✔️ |
 | Rumble | ❌ |
 | Bluetooth | ❌ |
 | 2.4GHz Wireless | ❌ |
 | XInput | ❌ |
-| Steam Input Compatibility | ✔️ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
+#### Variants
+
+<details>
+
+##### Nintendo 3DS
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//image.png" alt="Nintendo 3DS" height="150"/>
+</picture>
+
+##### Circle Pad Pro
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds//circlepro.png" alt="Circle Pad Pro" height="150"/>
+</picture>
+
+</details>
+
+### Nintendo 3DS XL
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//image.png" alt="Nintendo 3DS XL" height="250">
+</picture>
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Circle Pad | ❌ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L | ❌ |
+| R | ❌ |
+
+##### Menu Buttons
+
+- Start
+- Select
+
+##### System Buttons
+
+- Home
+
+##### Other Buttons
+
+- Power
+- 3D Slider
+- Wireless Switch
+
+##### Touch Screens
+
+| Index | Resolution | Type |
+| :---: | :---: | :---: |
+| 1 | 320x240 | Resistive |
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ❌ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ✔️ |
+| Gyroscope | ✔️ |
+| IR Reciever | ✔️ |
+| Extension Ports | 0 |
+| Headset Port | ✔️ |
+| Speaker | ✔️ |
+| Microphone | ✔️ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
+#### Variants
+
+<details>
+
+##### Nintendo 3DS XL
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//image.png" alt="Nintendo 3DS XL" height="150"/>
+</picture>
+
+##### Circle Pad Pro XL
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_ll//circlepro.png" alt="Circle Pad Pro XL" height="150"/>
+</picture>
+
+</details>
+
+### New Nintendo 3DS
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_new//image.png" alt="New Nintendo 3DS" height="250">
+</picture>
+
+*More information: https://fs-prod-cdn.nintendo-europe.com/media/downloads/support_1/new_nintendo_3ds/NewNintendo3DS_NewNintendo3DSXL_OperationsManual_UKV.pdf*
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Circle Pad | ❌ |
+| C-Stick | ❌ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L | ❌ |
+| R | ❌ |
+| ZL | ❌ |
+| ZR | ❌ |
+
+##### Menu Buttons
+
+- Start
+- Select
+
+##### System Buttons
+
+- Home
+
+##### Other Buttons
+
+- Power
+- 3D Slider
+- Volume Slider
+
+##### Touch Screens
+
+| Index | Resolution | Type |
+| :---: | :---: | :---: |
+| 1 | 320x240 | Resistive |
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ❌ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ✔️ |
+| Gyroscope | ✔️ |
+| IR Reciever | ✔️ |
+| Extension Ports | 0 |
+| Headset Port | ✔️ |
+| Speaker | ✔️ |
+| Microphone | ✔️ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
+### New Nintendo 3DS XL
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/console/nintendo/3ds_newll//image.png" alt="New Nintendo 3DS XL" height="250">
+</picture>
+
+*More information: https://fs-prod-cdn.nintendo-europe.com/media/downloads/support_1/new_nintendo_3ds/NewNintendo3DS_NewNintendo3DSXL_OperationsManual_UKV.pdf*
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Circle Pad | ❌ |
+| C-Stick | ❌ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L | ❌ |
+| R | ❌ |
+| ZL | ❌ |
+| ZR | ❌ |
+
+##### Menu Buttons
+
+- Start
+- Select
+
+##### System Buttons
+
+- Home
+
+##### Other Buttons
+
+- Power
+- 3D Slider
+- Volume Slider
+
+##### Touch Screens
+
+| Index | Resolution | Type |
+| :---: | :---: | :---: |
+| 1 | 320x240 | Resistive |
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ❌ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ✔️ |
+| Gyroscope | ✔️ |
+| IR Reciever | ✔️ |
+| Extension Ports | 0 |
+| Headset Port | ✔️ |
+| Speaker | ✔️ |
+| Microphone | ✔️ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
 
 </details>
 
