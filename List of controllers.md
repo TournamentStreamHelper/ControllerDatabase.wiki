@@ -534,7 +534,7 @@
 
 # Pads
 
-*Traditional controllers, as seen shipped with consoles like the Sony PlayStation 5, Microsoft Xbox Series X|S or the Nintendo Switch, or 3rd-party alternatives resembling said controllers*
+*Traditional controllers, as seen shipped with consoles like the Sony PlayStation 5, Microsoft Xbox Series X|S or the Nintendo Switch 2, or 3rd-party alternatives resembling said controllers*
 
 ## 8BitDo
 
