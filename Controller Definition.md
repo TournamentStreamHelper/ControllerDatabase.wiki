@@ -1502,4 +1502,4 @@ Note: At least one of the variants must use the default `image.png` file
 </details>
 
 ----------------------------------------------------------------------------------------------------------------------------
-Generated using [json-schema-for-humans](https://github.com/coveooss/json-schema-for-humans) on 2025-10-23 at 12:27:07 +0000
+Generated using [json-schema-for-humans](https://github.com/coveooss/json-schema-for-humans) on 2026-05-15 at 11:09:16 +0000
