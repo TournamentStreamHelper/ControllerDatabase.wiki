@@ -909,6 +909,90 @@
 
 </details>
 
+## Google
+
+### Google Stadia Controller
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/pad/google/stadia//image.png" alt="Google Stadia Controller" height="250">
+</picture>
+
+#### Functions
+
+<details>
+
+##### Analog Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Left Stick | ✔️ |
+| Right Stick | ✔️ |
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| L1 | ❌ |
+| R1 | ❌ |
+| L2 | ✔️ |
+| R2 | ✔️ |
+
+##### Menu Buttons
+
+- Options
+- Menu
+
+##### System Buttons
+
+- Capture
+- Stadia
+- Google Assistant
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ❌ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 1 |
+| Headset Port | ✔️ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | Standard |
+| Bluetooth | ✔️ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
 ## Hand Held Legend
 
 ### ProGCC 3
@@ -2961,7 +3045,7 @@
 | Gyroscope | ✔️ |
 | IR Reciever | ❌ |
 | Extension Ports | 0 |
-| Headset Port | ❌ |
+| Headset Port | ✔️ |
 | Speaker | ❌ |
 | Microphone | ❌ |
 | Rumble | Enhanced |
