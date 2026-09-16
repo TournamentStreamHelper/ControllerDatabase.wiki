@@ -1366,6 +1366,9 @@ Must be one of:
 * "saturn"
 * "dc"
 * "nsw2"
+* "ng64"
+* "ngcd"
+* "aes"
 
 </blockquote>
 </details>
@@ -1502,4 +1505,4 @@ Note: At least one of the variants must use the default `image.png` file
 </details>
 
 ----------------------------------------------------------------------------------------------------------------------------
-Generated using [json-schema-for-humans](https://github.com/coveooss/json-schema-for-humans) on 2026-09-16 at 20:10:13 +0000
+Generated using [json-schema-for-humans](https://github.com/coveooss/json-schema-for-humans) on 2026-09-16 at 20:41:52 +0000
