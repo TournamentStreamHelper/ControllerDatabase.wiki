@@ -879,6 +879,7 @@
 #### Native console compatibility
 
 - Nintendo Switch
+- Nintendo Switch 2
 - Sony PlayStation 3
 - Sony PlayStation 4
 - Sony PlayStation 5
@@ -971,6 +972,7 @@
 #### Native console compatibility
 
 - Nintendo Switch
+- Nintendo Switch 2
 - Sony PlayStation 3
 - Sony PlayStation 4
 - Sony PlayStation 5
@@ -1063,6 +1065,7 @@
 #### Native console compatibility
 
 - Nintendo Switch
+- Nintendo Switch 2
 - Sony PlayStation 3
 - Sony PlayStation 4
 - Sony PlayStation 5
@@ -1548,6 +1551,7 @@
 #### Native console compatibility
 
 - Nintendo Switch
+- Nintendo Switch 2
 
 #### Functions
 
@@ -1844,6 +1848,7 @@
 - Nintendo Entertainment System / Famicom
 - Nintendo GameCube
 - Nintendo Switch
+- Nintendo Switch 2
 - Super Nintendo Entertainment System / Super Famicom
 - Nintendo Wii
 
@@ -1937,6 +1942,7 @@
 #### Native console compatibility
 
 - Nintendo Switch
+- Nintendo Switch 2
 
 #### Functions
 
