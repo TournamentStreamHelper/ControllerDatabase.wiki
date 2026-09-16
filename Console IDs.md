@@ -22,4 +22,4 @@
 | `xb1` | Xbox One |
 | `xb360` | Xbox 360 |
 | `xbox` | Xbox |
-| `xbs` | Xbox Series X|S |
+| `xbs` | Xbox Series X\|S |

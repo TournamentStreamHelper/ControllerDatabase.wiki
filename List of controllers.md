@@ -163,7 +163,7 @@
 #### Native console compatibility
 
 - Xbox One
-- Xbox Series X|S
+- Xbox Series X\|S
 
 #### Functions
 
@@ -1662,7 +1662,7 @@
 #### Native console compatibility
 
 - Xbox One
-- Xbox Series X|S
+- Xbox Series X\|S
 
 #### Functions
 
@@ -2179,7 +2179,7 @@
 #### Native console compatibility
 
 - Xbox One
-- Xbox Series X|S
+- Xbox Series X\|S
 
 #### Functions
 
@@ -2268,7 +2268,7 @@
 #### Native console compatibility
 
 - Xbox One
-- Xbox Series X|S
+- Xbox Series X\|S
 
 #### Functions
 
@@ -2357,7 +2357,7 @@
 #### Native console compatibility
 
 - Xbox One
-- Xbox Series X|S
+- Xbox Series X\|S
 
 #### Functions
 
@@ -2446,7 +2446,7 @@
 #### Native console compatibility
 
 - Xbox One
-- Xbox Series X|S
+- Xbox Series X\|S
 
 #### Functions
 
