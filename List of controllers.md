@@ -1,235 +1,3 @@
-# Mice
-
-*Input devices which can be used to move a cursor on a computer’s screen in a seamless fashion, but may also be used for games*
-
-## Apple
-
-### Magic Mouse (2024)
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/mouse/apple/magic2024//image.png" alt="Magic Mouse (2024)" height="250">
-</picture>
-
-#### Functions
-
-<details>
-
-##### Trackpads
-
-| Name | Clickable |
-| :---: | :---: |
-| Touchpad | ✔️ |
-
-##### Cable
-
-- Interface: USB-C
-- Removable: ✔️
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Scroll Wheel | ❌ |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ❌ |
-| Gyroscope | ❌ |
-| IR Reciever | ❌ |
-| Extension Ports | 0 |
-| Headset Port | ❌ |
-| Speaker | ❌ |
-| Microphone | ❌ |
-| Rumble | ❌ |
-| Bluetooth | ✔️ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ❌ |
-
-</details>
-
-## Generic brand
-
-### Generic mouse
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/mouse/generic/generic//image.png" alt="Generic mouse" height="250">
-</picture>
-
-#### Functions
-
-<details>
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| Left Click | ❌ |
-| Right Click | ❌ |
-| Scroll Wheel Click | ❌ |
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Scroll Wheel | ✔️ |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ❌ |
-| Gyroscope | ❌ |
-| IR Reciever | ❌ |
-| Extension Ports | 0 |
-| Headset Port | ❌ |
-| Speaker | ❌ |
-| Microphone | ❌ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ❌ |
-
-</details>
-
-# Other
-
-*Any controller which cannot be categorized in the main categories (e.g. the Sega Dreamcast Fishing Rod Controller for Sega Bass Fishing)*
-
-## Sega
-
-### Sega Versus City arcade cabinet
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/other/sega/versuscity//image.png" alt="Sega Versus City arcade cabinet" height="250">
-</picture>
-
-#### Functions
-
-<details>
-
-##### Digital Sticks
-
-| Name | Clickable |
-| :---: | :---: |
-| Digital stick | ❌ |
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| Light Punch | ❌ |
-| Medium Punch | ❌ |
-| Heavy Punch | ❌ |
-| Light Kick | ❌ |
-| Medium Kick | ❌ |
-| Heavy Kick | ❌ |
-
-##### Menu Buttons
-
-- Start
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Scroll Wheel | ❌ |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ❌ |
-| Gyroscope | ❌ |
-| IR Reciever | ❌ |
-| Extension Ports | 0 |
-| Headset Port | ❌ |
-| Speaker | ❌ |
-| Microphone | ❌ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ❌ |
-| Steam Input Compatibility | ❌ |
-
-</details>
-
-# Accessibility controllers
-
-*Controllers specifically designed with the express goal of accessibility, such as the Xbox Adaptative Controller*
-
-## Microsoft
-
-### Microsoft Xbox Adaptive Controller
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/accessibility/microsoft/adaptive//image.png" alt="Microsoft Xbox Adaptive Controller" height="250">
-</picture>
-
-#### Native console compatibility
-
-- Xbox One
-- Xbox Series X\|S
-
-#### Functions
-
-<details>
-
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ✔️
-- Software SOCD Cleaning: ❌
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| A | ❌ |
-| B | ❌ |
-
-##### Menu Buttons
-
-- View
-- Menu
-
-##### System Buttons
-
-- Guide
-
-##### Other Buttons
-
-- Sync
-
-##### Cable
-
-- Interface: USB-C
-- Removable: ✔️
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Scroll Wheel | ❌ |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ❌ |
-| Gyroscope | ❌ |
-| IR Reciever | ❌ |
-| Extension Ports | 1 |
-| Headset Port | ✔️ |
-| Speaker | ❌ |
-| Microphone | ❌ |
-| Rumble | Standard |
-| Bluetooth | ✔️ |
-| 2.4GHz Wireless | ❌ |
-| XInput | ✔️ |
-| Steam Input Compatibility | ✔️ |
-
-</details>
-
 # Consoles
 
 *Any video game console, computer or phone being used as a portable system with its own set of controls, or as a controller for another console*
@@ -789,6 +557,238 @@
 
 </details>
 
+# Accessibility controllers
+
+*Controllers specifically designed with the express goal of accessibility, such as the Xbox Adaptative Controller*
+
+## Microsoft
+
+### Microsoft Xbox Adaptive Controller
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/accessibility/microsoft/adaptive//image.png" alt="Microsoft Xbox Adaptive Controller" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Xbox One
+- Xbox Series X\|S
+
+#### Functions
+
+<details>
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ✔️
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+
+##### Menu Buttons
+
+- View
+- Menu
+
+##### System Buttons
+
+- Guide
+
+##### Other Buttons
+
+- Sync
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ❌ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 1 |
+| Headset Port | ✔️ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | Standard |
+| Bluetooth | ✔️ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ✔️ |
+| Steam Input Compatibility | ✔️ |
+
+</details>
+
+# Mice
+
+*Input devices which can be used to move a cursor on a computer’s screen in a seamless fashion, but may also be used for games*
+
+## Apple
+
+### Magic Mouse (2024)
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/mouse/apple/magic2024//image.png" alt="Magic Mouse (2024)" height="250">
+</picture>
+
+#### Functions
+
+<details>
+
+##### Trackpads
+
+| Name | Clickable |
+| :---: | :---: |
+| Touchpad | ✔️ |
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ❌ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | ❌ |
+| Bluetooth | ✔️ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
+## Generic brand
+
+### Generic mouse
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/mouse/generic/generic//image.png" alt="Generic mouse" height="250">
+</picture>
+
+#### Functions
+
+<details>
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| Left Click | ❌ |
+| Right Click | ❌ |
+| Scroll Wheel Click | ❌ |
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ✔️ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
+# Other
+
+*Any controller which cannot be categorized in the main categories (e.g. the Sega Dreamcast Fishing Rod Controller for Sega Bass Fishing)*
+
+## Sega
+
+### Sega Versus City arcade cabinet
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/other/sega/versuscity//image.png" alt="Sega Versus City arcade cabinet" height="250">
+</picture>
+
+#### Functions
+
+<details>
+
+##### Digital Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Digital stick | ❌ |
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| Light Punch | ❌ |
+| Medium Punch | ❌ |
+| Heavy Punch | ❌ |
+| Light Kick | ❌ |
+| Medium Kick | ❌ |
+| Heavy Kick | ❌ |
+
+##### Menu Buttons
+
+- Start
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ❌ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
 # Leverless Controllers
 
 *Controllers whose goal is to mimic the layout of a keyboard while being used on a console or in a local multiplayer environment. Traditionally refers to a controller with an arcade stick layout but which removes the digital stick in favor of directional buttons (e.g. Hitbox, Snack Box Micro) but can also refer to other some other all-button alternatives such as the B0XX.*
@@ -1149,6 +1149,143 @@
 
 </details>
 
+# Keyboards
+
+*Input devices which can be used to type text on a computer, but may also be used for games*
+
+## Generic brand
+
+### Generic keyboard
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/keyboard/generic/generic//image.png" alt="Generic keyboard" height="250">
+</picture>
+
+#### Functions
+
+<details>
+
+##### Directional Buttons
+
+###### Set #1
+
+- Up
+- Down
+- Left
+- Right
+
+**SOCD Cleaning**
+
+- Hardware SOCD Cleaning: ❌
+- Software SOCD Cleaning: ❌
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| Escape | ❌ |
+| F1 | ❌ |
+| F2 | ❌ |
+| F3 | ❌ |
+| F4 | ❌ |
+| F5 | ❌ |
+| F6 | ❌ |
+| F7 | ❌ |
+| F8 | ❌ |
+| F9 | ❌ |
+| F10 | ❌ |
+| F11 | ❌ |
+| F12 | ❌ |
+| 1 | ❌ |
+| 2 | ❌ |
+| 3 | ❌ |
+| 4 | ❌ |
+| 5 | ❌ |
+| 6 | ❌ |
+| 7 | ❌ |
+| 8 | ❌ |
+| 9 | ❌ |
+| 0 | ❌ |
+| ` | ❌ |
+| - | ❌ |
+| = | ❌ |
+| [ | ❌ |
+| ] | ❌ |
+| \ | ❌ |
+| ; | ❌ |
+| ' | ❌ |
+| , | ❌ |
+| . | ❌ |
+| / | ❌ |
+| Tab | ❌ |
+| Caps Lock | ❌ |
+| L-Shift | ❌ |
+| L-Ctrl | ❌ |
+| L-Win | ❌ |
+| L-Alt | ❌ |
+| R-Shift | ❌ |
+| R-Ctrl | ❌ |
+| R-Win | ❌ |
+| R-Alt | ❌ |
+| Menu | ❌ |
+| Enter | ❌ |
+| Space | ❌ |
+| Backspace | ❌ |
+| Delete | ❌ |
+| Insert | ❌ |
+| Home | ❌ |
+| Page Up | ❌ |
+| Page Down | ❌ |
+| End | ❌ |
+| A | ❌ |
+| Z | ❌ |
+| E | ❌ |
+| R | ❌ |
+| T | ❌ |
+| Y | ❌ |
+| U | ❌ |
+| I | ❌ |
+| O | ❌ |
+| P | ❌ |
+| Q | ❌ |
+| S | ❌ |
+| D | ❌ |
+| F | ❌ |
+| G | ❌ |
+| H | ❌ |
+| J | ❌ |
+| K | ❌ |
+| L | ❌ |
+| M | ❌ |
+| W | ❌ |
+| X | ❌ |
+| C | ❌ |
+| V | ❌ |
+| B | ❌ |
+| N | ❌ |
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ❌ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ❌ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
 # Arcade sticks
 
 *Controllers whose goal is to mimic the layout of an arcade cabinet button panel*
@@ -1310,6 +1447,273 @@
 
 </details>
 
+## Nacon
+
+### Nacon Daija Arcade Stick (PlayStation 4 / PlayStation 3)
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/arcade_stick/nacon/daijaps4//image.png" alt="Nacon Daija Arcade Stick (PlayStation 4 / PlayStation 3)" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Sony PlayStation 3
+- Sony PlayStation 4
+
+#### Functions
+
+<details>
+
+##### Digital Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Digital stick | ❌ |
+
+##### Trackpads
+
+| Name | Clickable |
+| :---: | :---: |
+| Touchpad | ✔️ |
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| Square | ❌ |
+| Circle | ❌ |
+| Triangle | ❌ |
+| Cross | ❌ |
+| L1 | ❌ |
+| L2 | ❌ |
+| R1 | ❌ |
+| R2 | ❌ |
+| L3 | ❌ |
+| R3 | ❌ |
+
+##### Menu Buttons
+
+- Options
+
+##### System Buttons
+
+- Share
+- PS
+
+##### Digital-to-Analog Conversion Features
+
+| Emulated Input | Type of conversion | Associated Modifier Buttons |
+| :---: | :---: | :---: |
+| L2 | Full Button Press | 0 |
+| R2 | Full Button Press | 0 |
+| Left Stick | 8-way Movement | 0 |
+| Right Stick | 8-way Movement | 0 |
+
+##### Cable
+
+- Interface: USB-A
+- Removable: ❌
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ❌ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ✔️ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
+### Nacon Daija Arcade Stick (PlayStation 5 / PlayStation 4)
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/arcade_stick/nacon/daijaps5//image.png" alt="Nacon Daija Arcade Stick (PlayStation 5 / PlayStation 4)" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Sony PlayStation 4
+- Sony PlayStation 5
+
+#### Functions
+
+<details>
+
+##### Digital Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Digital stick | ❌ |
+
+##### Trackpads
+
+| Name | Clickable |
+| :---: | :---: |
+| Touchpad | ✔️ |
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| Square | ❌ |
+| Circle | ❌ |
+| Triangle | ❌ |
+| Cross | ❌ |
+| L1 | ❌ |
+| L2 | ❌ |
+| R1 | ❌ |
+| R2 | ❌ |
+| L3 | ❌ |
+| R3 | ❌ |
+
+##### Menu Buttons
+
+- Options
+
+##### System Buttons
+
+- Create
+- PS
+
+##### Other Buttons
+
+- Lock
+- Profile
+
+##### Digital-to-Analog Conversion Features
+
+| Emulated Input | Type of conversion | Associated Modifier Buttons |
+| :---: | :---: | :---: |
+| L2 | Full Button Press | 0 |
+| R2 | Full Button Press | 0 |
+| Left Stick | 8-way Movement | 0 |
+| Right Stick | 8-way Movement | 0 |
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ❌ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ✔️ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
+### Nacon Daija Arcade Stick (Xbox One / Xbox Series X|S)
+
+<picture>
+<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/arcade_stick/nacon/daijaxbox//image.png" alt="Nacon Daija Arcade Stick (Xbox One / Xbox Series X|S)" height="250">
+</picture>
+
+#### Native console compatibility
+
+- Xbox One
+- Xbox Series X\|S
+
+#### Functions
+
+<details>
+
+##### Digital Sticks
+
+| Name | Clickable |
+| :---: | :---: |
+| Digital stick | ❌ |
+
+##### Action Buttons
+
+| Name | Analog |
+| :---: | :---: |
+| A | ❌ |
+| B | ❌ |
+| X | ❌ |
+| Y | ❌ |
+| LT | ❌ |
+| LB | ❌ |
+| RT | ❌ |
+| RB | ❌ |
+| LSB | ❌ |
+| RSB | ❌ |
+
+##### Menu Buttons
+
+- Menu
+- View
+
+##### System Buttons
+
+- Xbox
+
+##### Other Buttons
+
+- Lock
+- Profile
+
+##### Digital-to-Analog Conversion Features
+
+| Emulated Input | Type of conversion | Associated Modifier Buttons |
+| :---: | :---: | :---: |
+| LT | Full Button Press | 0 |
+| RT | Full Button Press | 0 |
+| Left Stick | 8-way Movement | 0 |
+| Right Stick | 8-way Movement | 0 |
+
+##### Cable
+
+- Interface: USB-C
+- Removable: ✔️
+
+##### Other Features
+
+| Feature | Value |
+| :---: | :---: |
+| Scroll Wheel | ❌ |
+| Macro | ❌ |
+| Turbo | ❌ |
+| Accelerometer | ❌ |
+| Gyroscope | ❌ |
+| IR Reciever | ❌ |
+| Extension Ports | 0 |
+| Headset Port | ❌ |
+| Speaker | ❌ |
+| Microphone | ❌ |
+| Rumble | ❌ |
+| Bluetooth | ❌ |
+| 2.4GHz Wireless | ❌ |
+| XInput | ✔️ |
+| Steam Input Compatibility | ❌ |
+
+</details>
+
 ## Sony
 
 ### FlexStrike wireless fight stick
@@ -1392,143 +1796,6 @@
 | Rumble | ❌ |
 | Bluetooth | ❌ |
 | 2.4GHz Wireless | ✔️ |
-| XInput | ❌ |
-| Steam Input Compatibility | ❌ |
-
-</details>
-
-# Keyboards
-
-*Input devices which can be used to type text on a computer, but may also be used for games*
-
-## Generic brand
-
-### Generic keyboard
-
-<picture>
-<img src="https://raw.githubusercontent.com/Wolfy76700/ControllerDatabase/main/keyboard/generic/generic//image.png" alt="Generic keyboard" height="250">
-</picture>
-
-#### Functions
-
-<details>
-
-##### Directional Buttons
-
-###### Set #1
-
-- Up
-- Down
-- Left
-- Right
-
-**SOCD Cleaning**
-
-- Hardware SOCD Cleaning: ❌
-- Software SOCD Cleaning: ❌
-
-##### Action Buttons
-
-| Name | Analog |
-| :---: | :---: |
-| Escape | ❌ |
-| F1 | ❌ |
-| F2 | ❌ |
-| F3 | ❌ |
-| F4 | ❌ |
-| F5 | ❌ |
-| F6 | ❌ |
-| F7 | ❌ |
-| F8 | ❌ |
-| F9 | ❌ |
-| F10 | ❌ |
-| F11 | ❌ |
-| F12 | ❌ |
-| 1 | ❌ |
-| 2 | ❌ |
-| 3 | ❌ |
-| 4 | ❌ |
-| 5 | ❌ |
-| 6 | ❌ |
-| 7 | ❌ |
-| 8 | ❌ |
-| 9 | ❌ |
-| 0 | ❌ |
-| ` | ❌ |
-| - | ❌ |
-| = | ❌ |
-| [ | ❌ |
-| ] | ❌ |
-| \ | ❌ |
-| ; | ❌ |
-| ' | ❌ |
-| , | ❌ |
-| . | ❌ |
-| / | ❌ |
-| Tab | ❌ |
-| Caps Lock | ❌ |
-| L-Shift | ❌ |
-| L-Ctrl | ❌ |
-| L-Win | ❌ |
-| L-Alt | ❌ |
-| R-Shift | ❌ |
-| R-Ctrl | ❌ |
-| R-Win | ❌ |
-| R-Alt | ❌ |
-| Menu | ❌ |
-| Enter | ❌ |
-| Space | ❌ |
-| Backspace | ❌ |
-| Delete | ❌ |
-| Insert | ❌ |
-| Home | ❌ |
-| Page Up | ❌ |
-| Page Down | ❌ |
-| End | ❌ |
-| A | ❌ |
-| Z | ❌ |
-| E | ❌ |
-| R | ❌ |
-| T | ❌ |
-| Y | ❌ |
-| U | ❌ |
-| I | ❌ |
-| O | ❌ |
-| P | ❌ |
-| Q | ❌ |
-| S | ❌ |
-| D | ❌ |
-| F | ❌ |
-| G | ❌ |
-| H | ❌ |
-| J | ❌ |
-| K | ❌ |
-| L | ❌ |
-| M | ❌ |
-| W | ❌ |
-| X | ❌ |
-| C | ❌ |
-| V | ❌ |
-| B | ❌ |
-| N | ❌ |
-
-##### Other Features
-
-| Feature | Value |
-| :---: | :---: |
-| Scroll Wheel | ❌ |
-| Macro | ❌ |
-| Turbo | ❌ |
-| Accelerometer | ❌ |
-| Gyroscope | ❌ |
-| IR Reciever | ❌ |
-| Extension Ports | 0 |
-| Headset Port | ❌ |
-| Speaker | ❌ |
-| Microphone | ❌ |
-| Rumble | ❌ |
-| Bluetooth | ❌ |
-| 2.4GHz Wireless | ❌ |
 | XInput | ❌ |
 | Steam Input Compatibility | ❌ |
 
